@@ -3,6 +3,8 @@ title: "Figures and other images"
 source: https://developers.google.com/style/images
 ---
 
+# Diagrams, figures, and other images
+
 Use images only when they provide useful visual explanations of information
 that is otherwise difficult to express with words. For screenshots, be discreet. Only capture UIs
 that are important to the discussion.
@@ -35,7 +37,7 @@ Consider the following guidelines for images:
   - Image maps are problematic for accessibility.
   - Browser implementation for image maps varies, and image maps might not function correctly on mobile devices due to scaling.
   - The technical complexity of creating and maintaining a coordinates overlay is often prohibitive.
-  - Use descriptive filenames for your image files. For more information, see [Filenames and file types](https://developers.google.com/style/filenames).
+  - Use descriptive filenames for your image files. For more information, see [Filenames and file types](https://developers.google.com/style/filenames.md.txt).
 
 ## Text associated with images
 
@@ -282,7 +284,7 @@ double-resolution image, add a `srcset` attribute and specify both
 > [!NOTE]
 > **Note** : If you frequently revise an image, then you can use the `2x` image for both the `src` and `srcset` attributes, rather than maintaining multiple sizes of the image. If things stabilize and you no longer need to revise the image, then you can add a `1x` version.
 
-For more information, see the HTML specification for the `https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element`
+For more information, see the HTML specification for the `img`
 element.
 
 ## Layout of images on a page

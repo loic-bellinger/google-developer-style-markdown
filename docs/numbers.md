@@ -3,8 +3,10 @@ title: "Numbers"
 source: https://developers.google.com/style/numbers
 ---
 
+# Numbers
+
 > [!NOTE]
-> For information about formatting quantities like 10 MB, see [Units of measurement](https://developers.google.com/style/units-of-measure).
+> For information about formatting quantities like 10 MB, see [Units of measurement](https://developers.google.com/style/units-of-measure.md.txt).
 
 ## Ordinal numbers
 
@@ -25,7 +27,7 @@ a nonbreaking space between the number and the noun.
 In general, spell out the following:
 
 - Numbers from zero through nine, except as noted in
-  [Numbers as numerals](https://developers.google.com/style/numbers#numbers-as-numerals).
+  [Numbers as numerals](https://developers.google.com/style/numbers.md.txt#numbers-as-numerals).
 
   Recommended:
   two-day total
@@ -121,9 +123,9 @@ In general, use numerals for the following:
     Recommended: The
     menu contains 15 options but 6 of them are deselected.
 - Negative numbers.
-- Most [fractions](https://developers.google.com/style/numbers#fractions).
-- [Percentages](https://developers.google.com/style/numbers#percentages).
-- [Dimensions](https://developers.google.com/style/numbers#dimensions).
+- Most [fractions](https://developers.google.com/style/numbers.md.txt#fractions).
+- [Percentages](https://developers.google.com/style/numbers.md.txt#percentages).
+- [Dimensions](https://developers.google.com/style/numbers.md.txt#dimensions).
 - Numbers containing decimal points.
   - Treat decimal numbers as plural even when less than or equal to 1.0.
 
@@ -134,7 +136,7 @@ In general, use numerals for the following:
 - Measurements.
 
   Recommended: 8 pixels
-- [Numbers in a range](https://developers.google.com/style/numbers#ranges-of-numbers).
+- [Numbers in a range](https://developers.google.com/style/numbers.md.txt#ranges-of-numbers).
 
 ## Numbers as Roman numerals
 
@@ -142,7 +144,7 @@ In general, avoid using Roman numerals when possible. Instead, use Arabic numera
 are easier to scan.
 
 You can use Roman numerals for
-[sub-steps in numbered procedures](https://developers.google.com/style/procedures#sub-steps-in-numbered-procedures).
+[sub-steps in numbered procedures](https://developers.google.com/style/procedures.md.txt#sub-steps-in-numbered-procedures).
 
 ## Fractions
 
@@ -181,13 +183,13 @@ Recommended:
 
 For more information, see the following:
 
-- [Ranges of numbers with units](https://developers.google.com/style/units-of-measure#ranges)
-- [Range of numbers](https://developers.google.com/style/hyphens#number-range)
+- [Ranges of numbers with units](https://developers.google.com/style/units-of-measure.md.txt#ranges)
+- [Range of numbers](https://developers.google.com/style/hyphens.md.txt#number-range)
 
 ## Suspended hyphens
 
 When two or more hyphenated compounds that start with numbers modify the same
-word, use [suspended hyphens](https://developers.google.com/style/hyphens#suspended-hyphens).
+word, use [suspended hyphens](https://developers.google.com/style/hyphens.md.txt#suspended-hyphens).
 
 Recommended: You can set up the system to
 scan for new files at one-, two-, or three-hour intervals.
@@ -195,7 +197,7 @@ scan for new files at one-, two-, or three-hour intervals.
 ## Currency
 
 Make sure that it's clear what country's currency you are describing. For more information, see
-the [currency](https://developers.google.com/style/units-of-measure#currency) section in Units of measurement.
+the [currency](https://developers.google.com/style/units-of-measure.md.txt#currency) section in Units of measurement.
 
 For US dollars, use a comma to delineate the thousands place of whole
 currency. Use a period to delineate whole currency and fractions of currency.
@@ -267,4 +269,4 @@ For example, if using a feature incurs additional fees, add a link to pricing ca
 ## Mathematical notation and visuals
 
 For general guidance on formatting mathematical notation, such as equations and variables, see
-[Mathematical notation](https://developers.google.com/style/mathematical-notation).
+[Mathematical notation](https://developers.google.com/style/mathematical-notation.md.txt).

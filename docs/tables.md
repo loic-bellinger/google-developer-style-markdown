@@ -16,8 +16,8 @@ other. To decide which presentation to use, consult the following table:
 
 | Item type | Example | How to present |
 |---|---|---|
-| Each item is a single unit. | A list of programming language names, or a list of steps to follow. | Use a [numbered list, lettered list, or bulleted list](https://developers.google.com/style/lists#numbered-lettered-bulleted-lists). |
-| Each item is a pair of pieces of related data. | A list of term/definition pairs. | Use a [description list](https://developers.google.com/style/lists#description-lists) (or, in some contexts, a table). |
+| Each item is a single unit. | A list of programming language names, or a list of steps to follow. | Use a [numbered list, lettered list, or bulleted list](https://developers.google.com/style/lists.md.txt#numbered-lettered-bulleted-lists). |
+| Each item is a pair of pieces of related data. | A list of term/definition pairs. | Use a [description list](https://developers.google.com/style/lists.md.txt#description-lists) (or, in some contexts, a table). |
 | Each item is three or more pieces of related data. | A set of parameters, where each parameter has a name, a data type, and a description. | Use a table. |
 
 ### Places not to use tables
@@ -56,13 +56,13 @@ Recommended: Change the environment variables
 to values for your deployment, as listed in the following table:
 
 For more information, see the
-[Tables](https://developers.google.com/style/accessibility#tables) section of the "Accessibility" page.
+[Tables](https://developers.google.com/style/accessibility.md.txt#tables) section of the "Accessibility" page.
 
 ## Table placement
 
 - When introducing a table, use a complete sentence and try to refer to the table's position, using a phrase like *the following table* or *the preceding table*.
 - Don't put a table in the middle of a sentence.
-- Avoid using footnotes when possible. If your table does refer to footnotes, place them immediately following the table. For more information, see [Footnotes](https://developers.google.com/style/footnotes).
+- Avoid using footnotes when possible. If your table does refer to footnotes, place them immediately following the table. For more information, see [Footnotes](https://developers.google.com/style/footnotes.md.txt).
 
 ## Table captions
 
@@ -96,7 +96,7 @@ Recommended:
 - Don't merge cells. Don't use `colspan` or `rowspan` attributes.
 - Sort rows in a logical order, or alphabetically if there is no logical order.
 - If the table is long or complicated---for example, with multiple header rows or columns---consider splitting it into multiple tables.
-- Don't present new information in tables through images or symbols alone; always provide a descriptive `alt` attribute for the image or symbol. For more information, see [Alt text](https://developers.google.com/style/images#alt-text).
+- Don't present new information in tables through images or symbols alone; always provide a descriptive `alt` attribute for the image or symbol. For more information, see [Alt text](https://developers.google.com/style/images.md.txt#alt-text).
 
 ## Table column heads
 

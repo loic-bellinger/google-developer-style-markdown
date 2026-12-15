@@ -21,7 +21,7 @@ isn't relevant; it's fine to use the word *acronym* to refer to both.
   - *etc.* for *et cetera*
   - *min* for *minutes*
   - *CA* for *California*
-- [Contractions](https://developers.google.com/style/contractions) are discussed in a separate page of this style guide.
+- [Contractions](https://developers.google.com/style/contractions.md.txt) are discussed in a separate page of this style guide.
 
 ## Long and short versions of a word
 
@@ -35,7 +35,7 @@ The short versions of the words are not abbreviations, and
 if you use them, you don't need to put a period after them.
 
 If you're not sure whether a word is an abbreviation or just a short version
-of a longer word, look in our list of [resources](https://developers.google.com/style#editorial-resources).
+of a longer word, look in our list of [resources](https://developers.google.com/style.md.txt#editorial-resources).
 If that doesn't settle the issue, use the speaking test: if you speak the short
 version as a word (*This is a demo version of the product*), you can usually
 treat it as a word and not an abbreviation.
@@ -48,12 +48,12 @@ think about an abbreviation, it can slow down their reading comprehension.
 ### General dos and don'ts
 
 - Use standard acronyms and initialisms that will save the reader time.
-- Spell out abbreviations on first reference. For more information, see [When to spell out a term](https://developers.google.com/style/abbreviations#spelling-out).
+- Spell out abbreviations on first reference. For more information, see [When to spell out a term](https://developers.google.com/style/abbreviations.md.txt#spelling-out).
 - Avoid using abbreviations for terms that aren't related to the main topic of the document.
 - In the following examples, the main topic of the document is the internet of things, so *low Earth orbit* should not be abbreviated.
 - Recommended: The internet of things (IoT) service can even be used for connecting to sensors in low Earth orbit.
 - Not recommended: The IoT (internet of things) service can even be used for connecting to sensors in LEO (low Earth orbit).
-- Be wary of using specialized abbreviations that your readers might not understand. For more information about when to use such language, see [Jargon](https://developers.google.com/style/jargon).
+- Be wary of using specialized abbreviations that your readers might not understand. For more information about when to use such language, see [Jargon](https://developers.google.com/style/jargon.md.txt).
 
 ## When to spell out a term
 
@@ -68,7 +68,7 @@ only once, include it only if you think the abbreviation is as commonly used as 
 term. Otherwise, don't include the abbreviation.
 
 If the first mention of
-a term occurs in a [heading or title](https://developers.google.com/style/headings), you can use the abbreviation and
+a term occurs in a [heading or title](https://developers.google.com/style/headings.md.txt), you can use the abbreviation and
 then spell out the abbreviation in the first paragraph that follows the heading or title.
 
 When deciding to spell out a term, consider your audience. If your document is going to be
@@ -94,7 +94,7 @@ The following abbreviations rarely need to be spelled out:
 - PC
 - RAM
 - REST
-- [Units of measurement](https://developers.google.com/style/units-of-measure#byte-units) such as MB, MiB, GB, or GiB
+- [Units of measurement](https://developers.google.com/style/units-of-measure.md.txt#byte-units) such as MB, MiB, GB, or GiB
 - URL
 - USB
 
@@ -110,24 +110,24 @@ When you spell out a term and include its abbreviation in parentheses, do the fo
 - That is, don't capitalize the term only because the abbreviation includes capital letters.
 - Recommended: data manipulation language (DML)
 - Not recommended: Data Manipulation Language (DML)
-- Include the abbreviation in [link text](https://developers.google.com/style/cross-references#abbreviations).
+- Include the abbreviation in [link text](https://developers.google.com/style/cross-references.md.txt#abbreviations).
 
 ## Abbreviations not to use
 
 Don't use *i.e.* or *e.g.*; instead, use *that is* or
 *for example*, respectively. For more information, see
-[e.g.](https://developers.google.com/style/word-list#eg) and
-[i.e.](https://developers.google.com/style/word-list#ie)
+[e.g.](https://developers.google.com/style/word-list.md.txt#eg) and
+[i.e.](https://developers.google.com/style/word-list.md.txt#ie)
 
 It's [okay to use *etc.* in
 some circumstances](https://developers.google.com/style/word-list#etc), but it's best to use different phrasing in most lists.
 For more information, see
-[Comma-separated lists](https://developers.google.com/style/lists#comma-separated-lists).
+[Comma-separated lists](https://developers.google.com/style/lists.md.txt#comma-separated-lists).
 
 Don't use internet slang abbreviations such as
-[*tl;dr*](https://developers.google.com/style/word-list#tldr),
-[*ymmv*](https://developers.google.com/style/word-list#ymmv),
-[*RTFM*](https://developers.google.com/style/word-list#rtfm), or others. Write out what you
+[*tl;dr*](https://developers.google.com/style/word-list.md.txt#tldr),
+[*ymmv*](https://developers.google.com/style/word-list.md.txt#ymmv),
+[*RTFM*](https://developers.google.com/style/word-list.md.txt#rtfm), or others. Write out what you
 mean in a non-figurative way.
 
 Use the most common form of a word. If the spelled-out word is common
@@ -153,7 +153,7 @@ Follow these guidelines:
 
 ## Plural abbreviations
 
-For guidance about how to make abbreviations plural, see [Pluralization](https://developers.google.com/style/pluralization#making-abbreviations-plural).
+For guidance about how to make abbreviations plural, see [Pluralization](https://developers.google.com/style/pluralization.md.txt#making-abbreviations-plural).
 
 ## Abbreviations as verbs
 
@@ -173,7 +173,7 @@ abbreviations can vary, so in general, base your decision on the pronunciation t
 for your audience.
 
 In particular, our word list includes preferences for
-"[a SQL](https://developers.google.com/style/word-list#sql)", "[a FHIR](https://developers.google.com/style/word-list#fhir)",
-and "[an SAP](https://developers.google.com/style/word-list#sap)".
+"[a SQL](https://developers.google.com/style/word-list.md.txt#sql)", "[a FHIR](https://developers.google.com/style/word-list.md.txt#fhir)",
+and "[an SAP](https://developers.google.com/style/word-list.md.txt#sap)".
 
-For more information about articles, see [Articles](https://developers.google.com/style/articles).
+For more information about articles, see [Articles](https://developers.google.com/style/articles.md.txt).

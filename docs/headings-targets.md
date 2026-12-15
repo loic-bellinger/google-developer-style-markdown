@@ -3,16 +3,18 @@ title: "Headings as link targets"
 source: https://developers.google.com/style/headings-targets
 ---
 
+# Make headings into link targets
+
 This page discusses how to turn a heading into a link target by using an
 `id` attribute. For more information about how to format headings, see
-[Headings and titles](https://developers.google.com/style/headings).
+[Headings and titles](https://developers.google.com/style/headings.md.txt).
 
 In some content management systems, anchors are automatically created for headings. However, you
 might want to add a *custom* anchor to a heading for several reasons:
 
 - You want to use an anchor that's shorter than the automatically generated anchor.
 - You want to use an anchor for content that might be frequently linked to. Adding a custom anchor reduces the likelihood of breaking existing links if the heading text changes later.
-- You want to [revise a heading](https://developers.google.com/style/headings-targets#changing-an-anchor). If the anchor for the heading is generated automatically, then the anchor changes when you revise the heading, breaking existing links.
+- You want to [revise a heading](https://developers.google.com/style/headings-targets.md.txt#changing-an-anchor). If the anchor for the heading is generated automatically, then the anchor changes when you revise the heading, breaking existing links.
 
 
 ## Add a custom anchor

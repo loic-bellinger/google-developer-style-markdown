@@ -22,7 +22,7 @@ When you use a trademarked term, always use it to modify a noun, not as a noun
 by itself. Don't use a trademark as a verb.
 
 Never form a possessive or a plural from a trademark or change it in any way. For more
-information, see [Possessives](https://developers.google.com/style/possessives).
+information, see [Possessives](https://developers.google.com/style/possessives.md.txt).
 Recommended: Another option is to use a Chromebook notebook computer.
 
 Not recommended: Another option is to use a Chromebook.

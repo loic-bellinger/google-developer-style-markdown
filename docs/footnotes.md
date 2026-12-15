@@ -11,9 +11,9 @@ challenges for localization efforts.
 
 Instead of a footnote, consider using the following formats to convey information:
 
-- [Add a cross-reference](https://developers.google.com/style/cross-references).
-- [Use a note](https://developers.google.com/style/notices).
-- [Put it in a parenthetical](https://developers.google.com/style/parentheses).
+- [Add a cross-reference](https://developers.google.com/style/cross-references.md.txt).
+- [Use a note](https://developers.google.com/style/notices.md.txt).
+- [Put it in a parenthetical](https://developers.google.com/style/parentheses.md.txt).
 
 If the only way to convey this information is to use a footnote, then use a superscript
 number---for example, `<sup>1</sup>`.

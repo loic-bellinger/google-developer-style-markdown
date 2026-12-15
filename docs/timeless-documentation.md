@@ -42,7 +42,7 @@ The following words and phrases can undermine timelessness in documentation:
   for a product or feature, or they can inappropriately imply that a product or feature might change.
   In those cases, don't use such words and phrases.
 
-  For more information, see [Documenting future features](https://developers.google.com/style/future).
+  For more information, see [Documenting future features](https://developers.google.com/style/future.md.txt).
 - **Words and phrases that are implied** . At Google, we assume our documentation is current unless a specific release version is specified. Thus, words and phrases such as *currently* and *as of this writing* are implied by the existence of the documentation itself.
 - **Words and phrases that become outdated soon after publication** . Words such as *soon* and *latest* quickly become irrelevant.
 - **Words and phrases that assume prior knowledge of a product or feature** . If you must use words like *new*, give a reference point such as a date or version release number---for example, *The January 14, 2021 release of BigQuery includes a new resource panel.*

@@ -73,7 +73,7 @@ other punctuation for clarity.
 
 A couple of specific places where commas are a good idea:
 
-- In general, put a comma before the word *which* at the start of a nonrestrictive clause. For more information about this topic, see this guide's section on [relative pronouns](https://developers.google.com/style/pronouns#relative-pronouns) and Grammar Girl's page on [*which* versus *that*](https://www.quickanddirtytips.com/articles/which-versus-that/).
+- In general, put a comma before the word *which* at the start of a nonrestrictive clause. For more information about this topic, see this guide's section on [relative pronouns](https://developers.google.com/style/pronouns.md.txt#relative-pronouns) and Grammar Girl's page on [*which* versus *that*](https://www.quickanddirtytips.com/articles/which-versus-that/).
 - In general, put a semicolon or a period or a dash before a conjunctive adverb, such as *otherwise*, *however*, or *therefore*, and put a comma after the conjunctive adverb.
 
 In general, don't use a comma before the causal conjunction *because* unless it starts a nonrestrictive clause. For more information,
@@ -94,4 +94,4 @@ points in numbers](https://developers.google.com/style/numbers#commas-and-decima
 
 ## Punctuate examples
 
-For information about punctuating examples, see [Format examples](https://developers.google.com/style/format-examples).
+For information about punctuating examples, see [Format examples](https://developers.google.com/style/format-examples.md.txt).

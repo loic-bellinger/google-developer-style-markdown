@@ -12,7 +12,7 @@ documentation is compatible with assistive technologies and
 renders accurately.
 
 For general information about using and formatting numbers, see
-[Numbers](https://developers.google.com/style/numbers).
+[Numbers](https://developers.google.com/style/numbers.md.txt).
 
 **Note:** This page includes examples of formatting in HTML
 and Markdown in standard text. If you're using a third-party tool to display
@@ -56,7 +56,7 @@ The following sections provide formatting for common math-related notation.
 ### Operators
 
 To ensure accessibility and accurate HTML syntax, use
-[HTML entities](https://developers.google.com/style/mathematical-notation#html-entities)
+[HTML entities](https://developers.google.com/style/mathematical-notation.md.txt#html-entities)
 instead of keyboard symbols for operators. For example, use
 `&minus;` instead of a hyphen (`-`).
 
@@ -188,6 +188,6 @@ illustrating percentages.
 
 ## More resources
 
-- [Numbers](https://developers.google.com/style/numbers)
-- [Units of measure](https://developers.google.com/style/units-of-measure)
-- [Text-formatting summary](https://developers.google.com/style/text-formatting)
+- [Numbers](https://developers.google.com/style/numbers.md.txt)
+- [Units of measure](https://developers.google.com/style/units-of-measure.md.txt)
+- [Text-formatting summary](https://developers.google.com/style/text-formatting.md.txt)

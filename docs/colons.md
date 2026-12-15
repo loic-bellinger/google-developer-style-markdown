@@ -25,7 +25,7 @@ Not recommended: The fields are:
 
 In general, the first word in the text that follows a colon should be in
 lowercase. For exceptions, see
-[Capitalization and colons](https://developers.google.com/style/capitalization#capitalization-and-colons).
+[Capitalization and colons](https://developers.google.com/style/capitalization.md.txt#capitalization-and-colons).
 
 Recommended: Tone: concise,
 conversational, friendly, respectful
@@ -38,6 +38,6 @@ work, and request a developmental edit if you feel that it's warranted.
 ## See also
 
 For more information about how to punctuate introductory material, see the
-sections on [list introductions](https://developers.google.com/style/lists#intros) and [code-sample introductions](https://developers.google.com/style/code-samples#intros).
+sections on [list introductions](https://developers.google.com/style/lists.md.txt#intros) and [code-sample introductions](https://developers.google.com/style/code-samples.md.txt#intros).
 
-For information about when it's better to use colons than dashes, see [Dashes](https://developers.google.com/style/dashes#colons).
+For information about when it's better to use colons than dashes, see [Dashes](https://developers.google.com/style/dashes.md.txt#colons).

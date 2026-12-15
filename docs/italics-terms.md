@@ -12,7 +12,7 @@ introducing or discussing.
 
 For more information about italics and other formatting, including HTML and
 Markdown formatting for italics, see
-[Text-formatting summary](https://developers.google.com/style/text-formatting).
+[Text-formatting summary](https://developers.google.com/style/text-formatting.md.txt).
 
 ## New terms
 

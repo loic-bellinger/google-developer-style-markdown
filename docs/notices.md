@@ -3,6 +3,8 @@ title: "Notes and other notices"
 source: https://developers.google.com/style/notices
 ---
 
+# Notes, cautions, warnings, and other notices
+
 To give the reader important or useful information that isn't part of the flow of the text, you
 can offset the information with a notice. However, there's
 [evidence](https://www.nngroup.com/articles/tunnel-vision-and-selective-attention/)
@@ -26,8 +28,8 @@ Note
 :   An ordinary aside or tip. Provides information that is useful but not critical to the reader.
     For example, "Generating excessive amounts of traffic to external systems can resemble a
     denial-of-service attack." For more information, see
-    [when to use](https://developers.google.com/style/notices#when-to-use-a-note-notice-type)
-    and [when not to use](https://developers.google.com/style/notices#when-not-to-use-a-note-notice-type) a note notice type.
+    [when to use](https://developers.google.com/style/notices.md.txt#when-to-use-a-note-notice-type)
+    and [when not to use](https://developers.google.com/style/notices.md.txt#when-not-to-use-a-note-notice-type) a note notice type.
 
 Caution
 :   Tells the reader to proceed carefully. For example, "We don't recommend using a
@@ -54,7 +56,7 @@ Create a *note* when all of the following are true:
 
 ## When not to use a *note* notice type
 
-- Don't use *notes* for [cross-references](https://developers.google.com/style/cross-references).
+- Don't use *notes* for [cross-references](https://developers.google.com/style/cross-references.md.txt).
 - Don't use *notes* to tell the reader about prerequisites or about steps they should have taken earlier. Information like this should precede the step.
 - Don't make a full procedural step into a *note*.
 - Don't use *notes* to provide information that's necessary for the reader to succeed.

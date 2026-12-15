@@ -3,17 +3,19 @@ title: "Lists"
 source: https://developers.google.com/style/lists
 ---
 
+# Lists
+
 ## List or table?
 
 Tables and lists are both ways to present a set of similarly structured
 items. Sometimes it's not obvious when to choose one presentation over the
 other. To decide which presentation to use, see
-[List or table?](https://developers.google.com/style/tables#list-or-table)
+[List or table?](https://developers.google.com/style/tables.md.txt#list-or-table)
 
 **Note** : Don't use a list to show only one item. If you want to set a single
 item off from surrounding text, then use some other formatting. One exception to this guideline is
 a single-step procedure. For more information, see
-[Single-step procedures](https://developers.google.com/style/procedures#single-step-procedures).
+[Single-step procedures](https://developers.google.com/style/procedures.md.txt#single-step-procedures).
 
 ## Types of lists
 
@@ -22,10 +24,10 @@ lists in our documentation:
 
 | List type | Used for | HTML elements |
 |---|---|---|
-| Numbered list | A set of items where the sequence is significant, such as ordered steps, phases, or priorities. The following is an example of a numbered list: > Here's a sequence of steps to follow: > 1. Open the box. > 2. Remove the bobcat from the box. > 3. Feed the bobcat. Nested sequential lists are labeled with lowercase letters or lowercase Roman numerals. The following is an example of a nested sequential list: > Here's a list of things to do after breakfast, in order: > 1. Go shopping. >    1. Buy groceries: >       - Flour >       - Eggs >       - Sugar >       - Butter >    2. Go to mall: >       1. Buy dress. >       2. Buy shoes. > 2. Make cake. > 3. Build birthday present out of spare parts. > 4. Clean house. See also [Sub-steps in numbered procedures](https://developers.google.com/style/procedures#sublists). | `ol`, `li` |
+| Numbered list | A set of items where the sequence is significant, such as ordered steps, phases, or priorities. The following is an example of a numbered list: > Here's a sequence of steps to follow: > 1. Open the box. > 2. Remove the bobcat from the box. > 3. Feed the bobcat. Nested sequential lists are labeled with lowercase letters or lowercase Roman numerals. The following is an example of a nested sequential list: > Here's a list of things to do after breakfast, in order: > 1. Go shopping. >    1. Buy groceries: >       - Flour >       - Eggs >       - Sugar >       - Butter >    2. Go to mall: >       1. Buy dress. >       2. Buy shoes. > 2. Make cake. > 3. Build birthday present out of spare parts. > 4. Clean house. See also [Sub-steps in numbered procedures](https://developers.google.com/style/procedures.md.txt#sublists). | `ol`, `li` |
 | Bulleted list | A set of items that's not a sequence, such as a set of nonsequential options or examples. Make sure it's clear whether or not every item is required. The following is an example of a bulleted list: > Here's a list of things that can go wrong, in no particular order: > - Your bicycle might explode. > - The sun might go out. > - An ant might break its leg and require a tiny splint. | `ul`, `li` |
 | Description list | A set of terms, each with a description, definition, or explanation. Use this type of list if you want to draw attention to two or more terms (such as a glossary). The following is an example of a description list: > Here are some descriptions of types of birds: > Emu > :   The best kind of bird. > Crow > :   The other best kind of bird. > Peacock > :   Also the best kind of bird. > Phoenix > :   An even better kind of bird. | `dl`, `dt`, `dd` |
-| Description list that uses bulleted run-in headings | A set of introductory terms or phrases, each followed by a description, definition, or explanation. Use this type of list if you want to highlight and explain several concepts or save space. For information about how to format and punctuate run-in headings and their descriptions, see [Description lists that use run-in headings](https://developers.google.com/style/lists#description-lists-that-use-run-in-headings) in this document. The following is an example of a description list that uses bulleted run-in headings: > Here are some descriptions of types of birds: > - **Emu**: the best kind of bird > - **Crow**: the other best kind of bird > - **Peacock**: also the best kind of bird > - **Phoenix**: an even better kind of bird | `ul`, `li` |
+| Description list that uses bulleted run-in headings | A set of introductory terms or phrases, each followed by a description, definition, or explanation. Use this type of list if you want to highlight and explain several concepts or save space. For information about how to format and punctuate run-in headings and their descriptions, see [Description lists that use run-in headings](https://developers.google.com/style/lists.md.txt#description-lists-that-use-run-in-headings) in this document. The following is an example of a description list that uses bulleted run-in headings: > Here are some descriptions of types of birds: > - **Emu**: the best kind of bird > - **Crow**: the other best kind of bird > - **Peacock**: also the best kind of bird > - **Phoenix**: an even better kind of bird | `ul`, `li` |
 
 ## Multiple paragraph list items
 
@@ -56,7 +58,7 @@ the list, it's OK to not introduce a list with an introductory sentence.
 
 Introduce a list with a complete sentence, not a partial one that's
 completed by the list items. You can also use *the following* as a noun phrase (see
-[following](https://developers.google.com/style/word-list#following) in the word list).
+[following](https://developers.google.com/style/word-list.md.txt#following) in the word list).
 
 | Recommended | Not recommended |
 |---|---|
@@ -65,10 +67,10 @@ completed by the list items. You can also use *the following* as a noun phrase (
 | If you need to add an instance manually, do the following: 1. Click **Create instance**. 2. For **Name**, enter a name. | If you need to add an instance manually: 1. Click **Create instance**. 2. For **Name**, enter a name. |
 | #### Objectives - Create an instance - Snapshot an instance - Delete an instance | #### Objectives In the following tutorial, you will complete the following tasks: - Create an instance - Snapshot an instance - Delete an instance |
 
-For information about introducing sub-steps, see [Sub-steps in numbered procedures](https://developers.google.com/style/procedures#sublists).
+For information about introducing sub-steps, see [Sub-steps in numbered procedures](https://developers.google.com/style/procedures.md.txt#sublists).
 
 For information about punctuation and capitalization of lists, see
-[Capitalization and end punctuation](https://developers.google.com/style/lists#capitalization).
+[Capitalization and end punctuation](https://developers.google.com/style/lists.md.txt#capitalization).
 
 ## Unusual list numbering
 
@@ -80,7 +82,7 @@ Use nonstandard numbering in the following situations:
 ## Sub-steps in a numbered procedure
 
 For information about sub-steps in a numbered procedure, see
-[Procedures](https://developers.google.com/style/procedures#sublists).
+[Procedures](https://developers.google.com/style/procedures.md.txt#sublists).
 
 ## Parallel syntax
 
@@ -106,7 +108,7 @@ punctuation, except in the following cases:
 - If the item is entirely link text or a document title, don't add end punctuation.
 
 If you end up with inconsistent punctuation in your list, then either rewrite your list to use
-[parallel construction](https://developers.google.com/style/lists#parallel) or add end punctuation to every list item
+[parallel construction](https://developers.google.com/style/lists.md.txt#parallel) or add end punctuation to every list item
 for consistency.
 Recommended:
 
@@ -212,7 +214,7 @@ Budget Airlines reduces your ticket cost in several ways:
 ## Comma-separated lists
 
 When you write a list in a paragraph, use
-[serial commas](https://developers.google.com/style/commas#serial-commas) to separate the items.
+[serial commas](https://developers.google.com/style/commas.md.txt#serial-commas) to separate the items.
 
 Avoid ending a list with *etc.* or phrases like *and so on*.
 Instead, introduce the list in a way that makes it clear that the list isn't
@@ -226,4 +228,4 @@ Not recommended: The service processes
 event logs, clickstream data, social network interactions, e-commerce
 transactions, etc.
 
-For more information, see [etc.](https://developers.google.com/style/word-list#etc)
+For more information, see [etc.](https://developers.google.com/style/word-list.md.txt#etc)

@@ -12,7 +12,7 @@ Avoid using slashes, except in code.
 Don't use date formats that rely on slashes.
 
 For information about how to write dates, see
-[Dates and times](https://developers.google.com/style/dates-times).
+[Dates and times](https://developers.google.com/style/dates-times.md.txt).
 
 ## Slashes with alternatives
 

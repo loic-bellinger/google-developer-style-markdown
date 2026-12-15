@@ -34,7 +34,7 @@ Commission (FTC) issued.
 Not recommended: The Federal Trade
 Commission's (FTC's) rule.
 
-Avoid using *'s* to form a plural noun. For more information, see [Pluralization](https://developers.google.com/style/pluralization).
+Avoid using *'s* to form a plural noun. For more information, see [Pluralization](https://developers.google.com/style/pluralization.md.txt).
 
 ## Product, feature, and company names
 
@@ -60,7 +60,7 @@ nearby.
 
 Not recommended: The capabilities of
 Google's Search are vast.
-For information about using trademarks as adjectives, not nouns, see [Trademarks](https://developers.google.com/style/trademarks#use-trademarks-as-adjectives).
+For information about using trademarks as adjectives, not nouns, see [Trademarks](https://developers.google.com/style/trademarks.md.txt#use-trademarks-as-adjectives).
 
 ## Code items
 

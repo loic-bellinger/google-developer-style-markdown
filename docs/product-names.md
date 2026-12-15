@@ -3,6 +3,8 @@ title: "Product names"
 source: https://developers.google.com/style/product-names
 ---
 
+# Product names
+
 This page describes how to use product names.
 
 ## Capitalize product names
@@ -14,7 +16,7 @@ prepositions like *of* or *on* and articles like *a* or
 *the*. When you refer to a Google product, use title case except
 when you're matching a UI label. For information about how to refer to UI
 labels, see
-[UI elements and interaction](https://developers.google.com/style/ui-elements).
+[UI elements and interaction](https://developers.google.com/style/ui-elements.md.txt).
 
 
 When you write about any product, follow the official capitalization for the
@@ -62,7 +64,7 @@ the capitalization of a UI label if you're referring to one.
 
 
 For more general information about capitalization, see
-[Capitalization](https://developers.google.com/style/capitalization).
+[Capitalization](https://developers.google.com/style/capitalization.md.txt).
 
 ## Shorten Google product names
 
@@ -88,7 +90,7 @@ throughout much of the document.
 ## Possessives of product names
 
 For information about forming possessives with product names, see
-[Product, feature, and company names](https://developers.google.com/style/possessives#product,-feature,-and-company-names).
+[Product, feature, and company names](https://developers.google.com/style/possessives.md.txt#product,-feature,-and-company-names).
 
 ## Articles before product names
 
@@ -113,7 +115,7 @@ Recommended: An Anthos Service Mesh environment
 
 Recommended: A Service Mesh environment
 
-For more information about using articles, see [Articles](https://developers.google.com/style/articles).
+For more information about using articles, see [Articles](https://developers.google.com/style/articles.md.txt).
 
 ## Use "service" to refer to multiple products
 

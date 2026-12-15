@@ -10,23 +10,23 @@ do the following:
 
 - Don't use unnecessary capitalization; before you capitalize a word, think about why (and whether) it should be capitalized.
 - Don't rely on a difference in capitalization to convey meaning. For example, although people who are familiar with Kubernetes probably understand that a capitalized *Pod* is a Kubernetes unit, and a lowercase *pod* is any other kind of pod, that distinction is likely lost on many casual readers or those who are new to the domain.
-- Don't use all-uppercase, except in the following contexts: in official names, in [abbreviations](https://developers.google.com/style/abbreviations) that are always written in all-caps, or when referring to code that uses all-caps.
+- Don't use all-uppercase, except in the following contexts: in official names, in [abbreviations](https://developers.google.com/style/abbreviations.md.txt) that are always written in all-caps, or when referring to code that uses all-caps.
 - Don't use [camel
   case](https://en.wikipedia.org/wiki/Camel_case), except in official names or when referring to code that uses camel case.
 
 
 For information about how to capitalize specific words, see the
-[word list](https://developers.google.com/style/word-list).
+[word list](https://developers.google.com/style/word-list.md.txt).
 
 ## Capitalize product names
 
 
 For information about how to capitalize product names, see
-[Product names](https://developers.google.com/style/product-names).
+[Product names](https://developers.google.com/style/product-names.md.txt).
 
 ## Capitalization in titles and headings
 
-In [document titles and headings](https://developers.google.com/style/headings), use sentence case. That is,
+In [document titles and headings](https://developers.google.com/style/headings.md.txt), use sentence case. That is,
 capitalize only the first word in the title, the first word in a subheading after a colon, and any
 proper nouns or other terms that are always capitalized a certain way.
 
@@ -43,10 +43,10 @@ When you reference the title of any work or source that doesn't follow this guid
 original capitalization.
 
 For more information about internal and external references, see
-[Cross-references and linking](https://developers.google.com/style/cross-references).
+[Cross-references and linking](https://developers.google.com/style/cross-references.md.txt).
 
 For more information about formatting references to third-party sources,
-see [HTML and semantic tagging](https://developers.google.com/style/semantic-tagging).
+see [HTML and semantic tagging](https://developers.google.com/style/semantic-tagging.md.txt).
 
 ## Capitalization and colons
 
@@ -80,7 +80,7 @@ proper noun or proper adjective.
 ## Capitalization in lists
 
 Use sentence case for items in all types of lists. For more information, see
-[Capitalization and end punctuation](https://developers.google.com/style/lists#capitalization-and-end-punctuation).
+[Capitalization and end punctuation](https://developers.google.com/style/lists.md.txt#capitalization-and-end-punctuation).
 
 ## Capitalization for tables in text
 

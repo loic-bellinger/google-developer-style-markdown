@@ -3,6 +3,8 @@ title: "Voice and tone"
 source: https://developers.google.com/style/tone
 ---
 
+# Voice and tone
+
 In your documents, aim for a voice and tone that's conversational, friendly,
 and respectful without using slang or being overly colloquial or frivolous. Use
 a voice that's casual, natural, and approachable, not pedantic or pushy. Try to
@@ -21,29 +23,29 @@ Consider that readers come from many different cultures and may have varying
 levels of ability reading English. As much as possible, avoid culturally
 specific references. Simple and consistent writing can also make it easier to
 translate documents into other languages. For more information, see
-[Writing for a global audience](https://developers.google.com/style/translation).
+[Writing for a global audience](https://developers.google.com/style/translation.md.txt).
 
 For other writing best practices, see the following resources:
 
-- [Write accessible documentation](https://developers.google.com/style/accessibility)
-- [Write inclusive documentation](https://developers.google.com/style/inclusive-documentation)
+- [Write accessible documentation](https://developers.google.com/style/accessibility.md.txt)
+- [Write inclusive documentation](https://developers.google.com/style/inclusive-documentation.md.txt)
 
 ## Some things to avoid where possible
 
-- Buzzwords or [technical jargon](https://developers.google.com/style/jargon).
+- Buzzwords or [technical jargon](https://developers.google.com/style/jargon.md.txt).
 - Being too cutesy.
-- [Avoid figurative language](https://developers.google.com/style/inclusive-documentation#figurative-language), which includes metaphors and ableist language.
+- [Avoid figurative language](https://developers.google.com/style/inclusive-documentation.md.txt#figurative-language), which includes metaphors and ableist language.
 - Placeholder phrases like *please note* and *at this time.*
 - Choppy or long-winded sentences.
 - Starting all sentences with the same phrase (such as *You can* or *To do*).
 - Current pop-culture references.
-- Exclamation marks. In general, avoid exclamation points. See [Specific guidance on exclamation points](https://developers.google.com/style/periods#exclamation-points).
+- Exclamation marks. In general, avoid exclamation points. See [Specific guidance on exclamation points](https://developers.google.com/style/periods.md.txt#exclamation-points).
 - Wackiness, zaniness, and goofiness.
 - Phrasing that denigrates or insults any group of people.
 - Phrasing in terms of *let's* do something.
 - Using phrases like *simply*, *It's that simple*, *It's easy*, or *quickly* in a procedure.
 - Internet slang, or other [internet
-  abbreviations](https://developers.google.com/style/abbreviations#dont-use) such as *[tl;dr](https://developers.google.com/style/word-list#tldr)* or *[ymmv](https://developers.google.com/style/word-list#ymmv)*.
+  abbreviations](https://developers.google.com/style/abbreviations#dont-use) such as *[tl;dr](https://developers.google.com/style/word-list.md.txt#tldr)* or *[ymmv](https://developers.google.com/style/word-list.md.txt#ymmv)*.
 
 ## Some techniques and approaches to consider
 

@@ -3,7 +3,9 @@ title: "Code in text"
 source: https://developers.google.com/style/code-in-text
 ---
 
-In ordinary text sentences (as opposed to, say, [code samples](https://developers.google.com/style/code-samples)),
+# Code in text
+
+In ordinary text sentences (as opposed to, say, [code samples](https://developers.google.com/style/code-samples.md.txt)),
 use code font to mark up most things that have anything to do with code. Code
 font helps to clarify for your reader which text refers to an entity in these
 ways:
@@ -18,17 +20,17 @@ To mark text as code font, use the following:
 - In Markdown, use backticks (`` ` ``).
 
 For information about choosing HTML or Markdown, see
-[Markdown versus HTML](https://developers.google.com/style/markdown).
+[Markdown versus HTML](https://developers.google.com/style/markdown.md.txt).
 
 This page explains how to format code in ordinary text sentences. For more information about
 formatting and explaining placeholders, command-line syntax, and code samples, see the following
 resources:
 
-- [Formatting placeholders](https://developers.google.com/style/placeholders)
-- [Documenting command-line syntax](https://developers.google.com/style/code-syntax)
-- [Code samples](https://developers.google.com/style/code-samples)
-- [Code style guides](https://developers.google.com/style/code-samples#coding)
-- [Formatting a heading or title](https://developers.google.com/style/headings#formatting-a-heading-or-title)
+- [Formatting placeholders](https://developers.google.com/style/placeholders.md.txt)
+- [Documenting command-line syntax](https://developers.google.com/style/code-syntax.md.txt)
+- [Code samples](https://developers.google.com/style/code-samples.md.txt)
+- [Code style guides](https://developers.google.com/style/code-samples.md.txt#coding)
+- [Formatting a heading or title](https://developers.google.com/style/headings.md.txt#formatting-a-heading-or-title)
 
 ## Some specific items to put in code font
 
@@ -40,7 +42,7 @@ list:
 | Attribute names and values | The `imageURL` attribute contains the path for the image file that you can open in a browser---for example, `https://www.example.com/images/product.jpg`. You can create a VM instance using the `e2-highcpu-16` machine type in the `us-central1-a` region. |
 | Class names | The `SnapshotDiskOperator` class includes the `generate_snapshot_name` method. |
 | Command output | The output is similar to the following: ``` Found sysprep-specialize-script-ps1 in metadata. ... Finished running specialize scripts. ``` |
-| [Command-line utility names](https://developers.google.com/style/code-in-text#tool-names), such as `gcloud`, `gsutil`, `kubectl`, and `bq` | You can use the `kubectl` tool to define a network policy. |
+| [Command-line utility names](https://developers.google.com/style/code-in-text.md.txt#tool-names), such as `gcloud`, `gsutil`, `kubectl`, and `bq` | You can use the `kubectl` tool to define a network policy. |
 | Data types | Nested data is represented as a `STRUCT` type. |
 | Database elements (such as row and column names) | The query extracts the `month`, `julianday`, and `dayofweek` values from the `datetime` and `timestamp` columns. |
 | Defined (constant) values for an element or attribute | The constant `city` has the value `"San Francisco"`. |
@@ -48,23 +50,23 @@ list:
 | Element names (HTML and XML) | The `script` and `df-messenger` HTML elements should be in the `body` element of your page. A C-CDA document contains a header and a body enclosed within a `ClinicalDocument` XML element. When you refer to an element name, don't put angle brackets (`<>`) around the element name. |
 | Enum (enumerator) names | Generated from the protobuf enum `BOOL = 1;`. |
 | Environment variable names | Set the `CHROME_REMOTE_DESKTOP_DEFAULT_DESKTOP_SIZES` environment variable to include the resolution of your monitor. |
-| Filenames, [filename extensions](https://developers.google.com/style/filenames#file-type-names) (if used), and paths | Open the `pg_hba.conf` file, which is typically in the `/etc/postgresql/13/main` directory. |
+| Filenames, [filename extensions](https://developers.google.com/style/filenames.md.txt#file-type-names) (if used), and paths | Open the `pg_hba.conf` file, which is typically in the `/etc/postgresql/13/main` directory. |
 | Folders and directories | The configuration information for the reader deployment is in the `opentsdb-read.yaml.tpl` file in the `deployments` folder of the guide repository. |
 | [HTTP content-type](https://www.w3.org/Protocols/rfc1341/4_Content-Type.html) values | The value of the `Content-Type` header value is required and must be set to `application/fhir+json` as defined in the FHIR specification. |
-| [HTTP status codes](https://developers.google.com/style/code-in-text#statuscodes) | The HTTP `500 Internal Server Error` status code indicates that the server encountered an unexpected condition that prevented it from fulfilling the request. <br /> |
+| [HTTP status codes](https://developers.google.com/style/code-in-text.md.txt#statuscodes) | The HTTP `500 Internal Server Error` status code indicates that the server encountered an unexpected condition that prevented it from fulfilling the request. <br /> |
 | HTTP verbs | To specify image content directly using a local image file, you can use a `POST` request. |
 | IAM role names | Grant the new service account the `roles/cloudfunctions.invoker` IAM role for the `trace` function. |
 | IP addresses | The other nodes of the cluster should contact this host on IP address `10.10.10.10.` |
 | Language keywords | The SQL statement contains the dataset table name after the `FROM` keyword in the format of `PROJECT_NAME.DATASET.TABLE_NAME`. |
-| [Method and function names](https://developers.google.com/style/code-in-text#methods) | The `ST_GEOPOINT` function uses the longitude and latitude of the Colosseum in Rome. To fetch the status of the job, call the `get_job_status` method. |
+| [Method and function names](https://developers.google.com/style/code-in-text.md.txt#methods) | The `ST_GEOPOINT` function uses the longitude and latitude of the Colosseum in Rome. To fetch the status of the job, call the `get_job_status` method. |
 | Namespace aliases | Use Config Sync to apply the package only to the `default` namespace. |
-| [Placeholder variables](https://developers.google.com/style/placeholders) | Replace `SUBNETWORK_NAME` with the resource ID of the private subnet that you want the blueprint to use. |
+| [Placeholder variables](https://developers.google.com/style/placeholders.md.txt) | Replace `SUBNETWORK_NAME` with the resource ID of the private subnet that you want the blueprint to use. |
 | Package names | The Beautiful Soup library for parsing web pages is distributed as the `beautifulsoup4` package. |
 | Port numbers | Each member Pod must have a container that's listening on TCP port `50000`. |
 | Query parameter names and values | If you want to return all contents under a directory, use the `recursive=true` query parameter with your request. |
 | Strings (such as URLs or domain names) that are used in commands and code | In IAM, a condition can specify a page that only Human Resources admins can access---for example, `https://hr.example.com`. The `logID` field includes the domain `corpaudits.example.com`. |
 | Text input | In the **Key name** field, enter `config-management`. |
-| [UI elements](https://developers.google.com/style/ui-elements) that are rendered based on previously entered text (such as a server or instance name) | From the **Server name** list, select **`my-sql-cluster1`**. Click **`my-instance`**. If a code-formatted element appears in UI, add bold as well. For more information, see [Code in UI elements](https://developers.google.com/style/code-in-text#code-in-ui). |
+| [UI elements](https://developers.google.com/style/ui-elements.md.txt) that are rendered based on previously entered text (such as a server or instance name) | From the **Server name** list, select **`my-sql-cluster1`**. Click **`my-instance`**. If a code-formatted element appears in UI, add bold as well. For more information, see [Code in UI elements](https://developers.google.com/style/code-in-text.md.txt#code-in-ui). |
 
 Generally, don't put quotation marks around code unless the quotation marks
 are part of the code.
@@ -79,14 +81,14 @@ or as a code entity like an attribute or value, then use code font.
 |---|---|
 | Domain names | The test environment is designed only for standard application offerings from example.com. |
 | Names of products, services, and organizations | Example Organization has current and former employees who use Google products such as Google Docs and Google Sheets. |
-| URLs that the reader is supposed to follow in a browser | You can find support at https://support.example.com. It's usually best to format a URL as a link and use descriptive link text instead of exposing the URL itself. For more information, see [Avoid URLs as link text](https://developers.google.com/style/cross-references#urls). |
+| URLs that the reader is supposed to follow in a browser | You can find support at https://support.example.com. It's usually best to format a URL as a link and use descriptive link text instead of exposing the URL itself. For more information, see [Avoid URLs as link text](https://developers.google.com/style/cross-references.md.txt#urls). |
 
 ## Code in UI elements
 
 If a
-[UI element](https://developers.google.com/style/ui-elements#formatting)
+[UI element](https://developers.google.com/style/ui-elements.md.txt#formatting)
 meets the
-[requirements for code font](https://developers.google.com/style/code-in-text#code),
+[requirements for code font](https://developers.google.com/style/code-in-text.md.txt#code),
 then use both code font and bold for that element.
 Recommended: In the **Network** list, select
 **`my-net-2`**.

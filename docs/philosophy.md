@@ -37,4 +37,4 @@ have a couple of reasons for that:
 - Too much explanation can clutter up a page. Readers most often want a brief answer to a specific question, rather than a detailed explanation.
 
 That said, we recognize that it's sometimes useful to know why we made a
-given choice, so we've started to include occasional explanations in the [What's new](https://developers.google.com/style/whats-new) page.
+given choice, so we've started to include occasional explanations in the [What's new](https://developers.google.com/style/whats-new.md.txt) page.

@@ -3,14 +3,16 @@ title: "About this guide"
 source: https://developers.google.com/style
 ---
 
+# About this guide
+
 This style guide provides editorial guidelines for writing clear and consistent technical
 documentation for an audience of software developers and other technical practitioners.
 
 If you're new to the guide and looking for introductory topics about our style, then start with
-[Highlights](https://developers.google.com/style/highlights), [Voice and tone](https://developers.google.com/style/tone), and
-[Text-formatting summary](https://developers.google.com/style/text-formatting). Otherwise, use the guide as
+[Highlights](https://developers.google.com/style/highlights.md.txt), [Voice and tone](https://developers.google.com/style/tone.md.txt), and
+[Text-formatting summary](https://developers.google.com/style/text-formatting.md.txt). Otherwise, use the guide as
 a reference document for specific questions. For example, you can look up terms in the
-[word list](https://developers.google.com/style/word-list).
+[word list](https://developers.google.com/style/word-list.md.txt).
 
 ## Editorial resources
 

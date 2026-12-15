@@ -23,4 +23,4 @@ manager turns green within a few minutes, and the connector instance is
 displayed shortly after.
 
 For information about which preposition to use when referring to UI elements, see
-[UI elements and interaction](https://developers.google.com/style/ui-elements#prepositions).
+[UI elements and interaction](https://developers.google.com/style/ui-elements.md.txt#prepositions).

@@ -11,18 +11,18 @@ vaguely defined or overloaded terms like *solution*, *support*, or
 
 Typically, the meaning of jargon isn't understood except by the specific group. For this reason,
 jargon can hamper our efforts to publish content that's clear, that reaches a
-[global audience](https://developers.google.com/style/translation)
+[global audience](https://developers.google.com/style/translation.md.txt)
 in multiple languages, that serves readers at various levels of product knowledge, and that's
 inclusive of different groups and cultures. For more information about writing with
 inclusivity and diversity in mind, see
-[Write inclusive documentation](https://developers.google.com/style/inclusive-documentation).
+[Write inclusive documentation](https://developers.google.com/style/inclusive-documentation.md.txt).
 
 However, some jargon is widely understood and accepted by our industry or by the intended
 audience of a document. It can be valuable to include jargon in a document when you know that
 readers search for those terms. If you're going to use jargon, consider the following questions:
 
 - **Can you write around the term?** If you don't need the term for search engine optimization (SEO), try writing around it. For example, instead of writing *Hold a post-mortem*, write *When the project is finished, review what processes worked or didn't work*. Instead of writing *Create a back-of-the-envelope design*, write *Use an informal design process*.
-- **Can you replace the term with a different, more specific term?** For example, the [word list](https://developers.google.com/style/word-list) for this style guide offers several replacement terms: *affected area* or *spatial impact* (for *blast radius*), *import* or *load* (for *ingest*), and *ready-made* or *pre-built* (for *off-the-shelf*). When a term on the word list is marked as "Don't use" (some jargon can be considered offensive, violent, or not inclusive), replace that term or write around it.
+- **Can you replace the term with a different, more specific term?** For example, the [word list](https://developers.google.com/style/word-list.md.txt) for this style guide offers several replacement terms: *affected area* or *spatial impact* (for *blast radius*), *import* or *load* (for *ingest*), and *ready-made* or *pre-built* (for *off-the-shelf*). When a term on the word list is marked as "Don't use" (some jargon can be considered offensive, violent, or not inclusive), replace that term or write around it.
 - **Are you using the term only once in your document?** If so, describe the term in plain language and refer to it in parentheses, or link to a trusted definition.
 
   Recommended: You then move the task to an
@@ -41,7 +41,7 @@ readers search for those terms. If you're going to use jargon, consider the foll
   a pattern called a
   [*dead letter queue*](https://en.wikipedia.org/wiki/Dead_letter_queue).
 - **Is the term used in a command or code sample?** If so, use the words only in direct reference to the code items
-  ([formatted as code](https://developers.google.com/style/code-in-text)), and make it clear
+  ([formatted as code](https://developers.google.com/style/code-in-text.md.txt)), and make it clear
   what you're referring to.
 
 

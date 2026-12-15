@@ -3,6 +3,8 @@ title: "Global audience"
 source: https://developers.google.com/style/translation
 ---
 
+# Write for a global audience
+
 We write our developer documentation in US English, but some of it is
 translated into languages other than English or is read by developers for whom
 English is not their primary language.
@@ -19,9 +21,9 @@ For more information, see
 
 For other writing best practices, see the following resources:
 
-- [Write accessible documentation](https://developers.google.com/style/accessibility)
-- [Write inclusive documentation](https://developers.google.com/style/inclusive-documentation)
-- [Voice and tone](https://developers.google.com/style/tone)
+- [Write accessible documentation](https://developers.google.com/style/accessibility.md.txt)
+- [Write inclusive documentation](https://developers.google.com/style/inclusive-documentation.md.txt)
+- [Voice and tone](https://developers.google.com/style/tone.md.txt)
 
 ## Use clear, concise, and unambiguous language
 
@@ -74,12 +76,12 @@ unambiguous.
 
 ### Use active voice and present tense
 
-- Use [present tense](https://developers.google.com/style/tense) and avoid complex or uncommon verb forms.
-- Use active voice. The subject of the sentence is the person or thing performing the action. With passive voice, it's often hard for readers to figure out who's supposed to do something. For more information, see [Active voice](https://developers.google.com/style/voice).
+- Use [present tense](https://developers.google.com/style/tense.md.txt) and avoid complex or uncommon verb forms.
+- Use active voice. The subject of the sentence is the person or thing performing the action. With passive voice, it's often hard for readers to figure out who's supposed to do something. For more information, see [Active voice](https://developers.google.com/style/voice.md.txt).
 - Avoid participles and gerunds (that is, *verbing*) when possible. *Verbing* can be
   less direct and ambiguous. Consider replacing *using* with *by using*,
   *that use* (or *that uses*), or *you use* as appropriate. For more information, see
-  the word list entry [using](https://developers.google.com/style/word-list#using).
+  the word list entry [using](https://developers.google.com/style/word-list.md.txt#using).
 
   | Recommended | Not recommended |
   |---|---|
@@ -88,12 +90,12 @@ unambiguous.
 
 ### Use words in their primary sense
 
-- Don't use the same word to mean different things. In particular, avoid using the same word as both a noun and a verb in close proximity. For examples of words that have multiple meanings, see the word list entries for [once](https://developers.google.com/style/word-list#once), [while](https://developers.google.com/style/word-list#while), [as](https://developers.google.com/style/word-list#as), and [since](https://developers.google.com/style/word-list#since).
-- Avoid directional language (for example, *above* or *below*) in procedural documentation. For more information, see [UI elements and interaction](https://developers.google.com/style/ui-elements#buttons).
+- Don't use the same word to mean different things. In particular, avoid using the same word as both a noun and a verb in close proximity. For examples of words that have multiple meanings, see the word list entries for [once](https://developers.google.com/style/word-list.md.txt#once), [while](https://developers.google.com/style/word-list.md.txt#while), [as](https://developers.google.com/style/word-list.md.txt#as), and [since](https://developers.google.com/style/word-list.md.txt#since).
+- Avoid directional language (for example, *above* or *below*) in procedural documentation. For more information, see [UI elements and interaction](https://developers.google.com/style/ui-elements.md.txt#buttons).
 
 ### Use helper words and optional words
 
-- Use qualifying nouns for technical keywords. For example, when referring to a file called `example.yaml`, call it the *`example.yaml` file* and not *`example.yaml`* by itself. For more information, see [Grammatical treatment of code elements](https://developers.google.com/style/code-in-text#keywords).
+- Use qualifying nouns for technical keywords. For example, when referring to a file called `example.yaml`, call it the *`example.yaml` file* and not *`example.yaml`* by itself. For more information, see [Grammatical treatment of code elements](https://developers.google.com/style/code-in-text.md.txt#keywords).
 - Repeat a word if the redundancy improves comprehension.
 
   | Recommended | Not recommended |
@@ -112,10 +114,10 @@ unambiguous.
   | Identify all of the datasets. | Identify all the datasets. |
   | Start the profiler, and then run the app. | Start the profiler, then run the app. |
 
-  See also [Optional pronouns](https://developers.google.com/style/pronouns#optional-pronouns).
+  See also [Optional pronouns](https://developers.google.com/style/pronouns.md.txt#optional-pronouns).
 - Don't omit relative pronouns. To provide clarity and to avoid ambiguity, use relative
   pronouns such as *that* and *which*. For more information, see
-  [Relative pronouns](https://developers.google.com/style/pronouns#relative-pronouns).
+  [Relative pronouns](https://developers.google.com/style/pronouns.md.txt#relative-pronouns).
 
   Recommended: You can programmatically update
   the rules that you previously defined.
@@ -125,7 +127,7 @@ unambiguous.
 
 ### Clarify abbreviations and pronouns
 
-- Define abbreviations. Abbreviations can be confusing out of context, and they don't translate well. Spell things out whenever possible, at least the first time that you use a given term. For more information, see [Abbreviations](https://developers.google.com/style/abbreviations).
+- Define abbreviations. Abbreviations can be confusing out of context, and they don't translate well. Spell things out whenever possible, at least the first time that you use a given term. For more information, see [Abbreviations](https://developers.google.com/style/abbreviations.md.txt).
 - Clarify antecedents. Using pronouns can get tricky when translators are working with small,
   unconnected strings of text. Help them out by making things as clear as
   possible. For example, if a pronoun is ambiguous, then replace it with the
@@ -141,13 +143,13 @@ unambiguous.
 
 Be careful with how you use plural and possessive forms. In general, don't form a plural with
 *'s*, don't use the plural or possessive form with trademarks of company, product, and feature
-names, and don't use uncommon contractions. For more information, see [Possessives](https://developers.google.com/style/possessives), [Pluralization](https://developers.google.com/style/pluralization), and [Contractions](https://developers.google.com/style/contractions).
+names, and don't use uncommon contractions. For more information, see [Possessives](https://developers.google.com/style/possessives.md.txt), [Pluralization](https://developers.google.com/style/pluralization.md.txt), and [Contractions](https://developers.google.com/style/contractions.md.txt).
 
 ## Address users and their needs directly
 
 Address the user and their needs directly and avoid providing unnecessary information.
 
-- Address the reader directly. Use *you*, instead of *the user* or *they*, unless you're referring to someone who uses the software that the reader is developing. For more information, see [Second person and first person](https://developers.google.com/style/person).
+- Address the reader directly. Use *you*, instead of *the user* or *they*, unless you're referring to someone who uses the software that the reader is developing. For more information, see [Second person and first person](https://developers.google.com/style/person.md.txt).
 - Provide context. Don't assume that the reader already knows what you're talking about.
 
 - Avoid negative constructions when possible. Consider whether it's necessary to tell the reader what they can't do instead of what they can.
@@ -169,27 +171,27 @@ translation.
 ### Use standard sentence structures and formatting
 
 - Use standardized phrases for frequently used sentences, introductory phrases, and other common
-  tasks. For examples, read about [introducing links](https://developers.google.com/style/cross-references#link-introductions),
-  [introducing output](https://developers.google.com/style/placeholders#placeholders-in-output), and
-  [introducing code samples](https://developers.google.com/style/code-samples#introductions).
+  tasks. For examples, read about [introducing links](https://developers.google.com/style/cross-references.md.txt#link-introductions),
+  [introducing output](https://developers.google.com/style/placeholders.md.txt#placeholders-in-output), and
+  [introducing code samples](https://developers.google.com/style/code-samples.md.txt#introductions).
 
 - Use standard English word order. Sentences follow the *subject + verb + object* order.
 - Try to keep the main subject and verb as close to the beginning of the sentence as possible.
-- Use the conditional clause first. If you want to tell the audience to do something in a particular circumstance, mention the circumstance before you provide the instruction. For more information, see [Sentence structure](https://developers.google.com/style/sentence-structure).
-- Make list items consistent. Make list items parallel in structure. Be consistent in your capitalization and punctuation. For more information, see [Lists](https://developers.google.com/style/lists).
+- Use the conditional clause first. If you want to tell the audience to do something in a particular circumstance, mention the circumstance before you provide the instruction. For more information, see [Sentence structure](https://developers.google.com/style/sentence-structure.md.txt).
+- Make list items consistent. Make list items parallel in structure. Be consistent in your capitalization and punctuation. For more information, see [Lists](https://developers.google.com/style/lists.md.txt).
 
 ### Use consistent text formatting
 
-- Use consistent typographic formats. Use bold and italics consistently. Don't switch from using italics for emphasis to underlining. For more information, see [Text-formatting summary](https://developers.google.com/style/text-formatting).
-- Use consistent capitalization. For more information, see [Capitalization](https://developers.google.com/style/capitalization).
+- Use consistent typographic formats. Use bold and italics consistently. Don't switch from using italics for emphasis to underlining. For more information, see [Text-formatting summary](https://developers.google.com/style/text-formatting.md.txt).
+- Use consistent capitalization. For more information, see [Capitalization](https://developers.google.com/style/capitalization.md.txt).
 
 ## Be inclusive
 
-You're not writing for your culture. Write with inclusivity in mind. For more information, see [Writing inclusive documentation](https://developers.google.com/style/inclusive-documentation).
+You're not writing for your culture. Write with inclusivity in mind. For more information, see [Writing inclusive documentation](https://developers.google.com/style/inclusive-documentation.md.txt).
 
-- Write [dates and times](https://developers.google.com/style/dates-times) in unambiguous and clear ways.
+- Write [dates and times](https://developers.google.com/style/dates-times.md.txt) in unambiguous and clear ways.
 - Don't be too culturally specific. In particular, don't refer to specific holidays, cultural practices, or sports unless you're certain they're known worldwide.
-- Use a diverse set of example names. If you need to use people's names (for example, as email addresses), use a diverse set of names. For more information, see [Example domains and names](https://developers.google.com/style/examples).
+- Use a diverse set of example names. If you need to use people's names (for example, as email addresses), use a diverse set of names. For more information, see [Example domains and names](https://developers.google.com/style/examples.md.txt).
 - Avoid colloquialisms, idioms, or slang. Phrases like *ballpark figure*, *back burner*, or *hang in there* can be confusing and difficult to translate.
 - Avoid humor. Most humor is difficult to translate, and much humor is culturally specific.
 - Avoid geographically specific references, like the seasons. Remember that August isn't summer in the southern hemisphere. For more information, see [Expressing divisions of the
@@ -199,4 +201,4 @@ You're not writing for your culture. Write with inclusivity in mind. For more in
 
 Use screenshots and text in figures sparingly. Images don't get translated. Any new information
 should be conveyed through text and not introduced in a figure or image. For more information, see
-[Figures and other images](https://developers.google.com/style/images).
+[Figures and other images](https://developers.google.com/style/images.md.txt).

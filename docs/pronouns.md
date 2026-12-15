@@ -66,7 +66,7 @@ To avoid ambiguity and clarify meaning in sentences, use optional pronouns such 
 | You can use other option parameters, which are described in the following section. | You can use other option parameters, described in the following section. |
 
 For more information, see
-[Relative pronouns](https://developers.google.com/style/pronouns#relative-pronouns).
+[Relative pronouns](https://developers.google.com/style/pronouns.md.txt#relative-pronouns).
 
 ## Personal pronouns
 
@@ -78,7 +78,7 @@ in the following contexts:
 - Using *we* to refer to your organization, after using your organization's name. For example, "Example Pet Store recommends that you feed your aardvark Standardized Aardvark Treats. We cannot guarantee the happiness of your aardvark otherwise."
 
 Use the second-person pronoun (*you*) whenever possible. For more information about
-second person, see [Second person and first person](https://developers.google.com/style/person).
+second person, see [Second person and first person](https://developers.google.com/style/person.md.txt).
 
 ## Relative pronouns
 

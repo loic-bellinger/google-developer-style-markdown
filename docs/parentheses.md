@@ -33,4 +33,4 @@ Not recommended: Enter a name for the instance (for example, `my-instance-99`).
 Not recommended: Enter a six-digit hex number (for example, if you want the color forest green, enter
 `228B22`), and then click **OK**.
 
-Don't use parentheses to indicate optional plurals. For more information, see [Plurals in parentheses](https://developers.google.com/style/pluralization#plurals-in-parentheses).
+Don't use parentheses to indicate optional plurals. For more information, see [Plurals in parentheses](https://developers.google.com/style/pluralization.md.txt#plurals-in-parentheses).

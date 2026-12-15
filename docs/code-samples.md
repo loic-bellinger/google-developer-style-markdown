@@ -9,19 +9,19 @@ This page explains how to format code samples. For more information about format
 explaining code that appears in text, command-line syntax, and placeholders, see the following
 resources:
 
-- [Code in text](https://developers.google.com/style/code-in-text)
-- [Documenting command-line syntax](https://developers.google.com/style/code-syntax)
-- [Formatting placeholders](https://developers.google.com/style/placeholders)
+- [Code in text](https://developers.google.com/style/code-in-text.md.txt)
+- [Documenting command-line syntax](https://developers.google.com/style/code-syntax.md.txt)
+- [Formatting placeholders](https://developers.google.com/style/placeholders.md.txt)
 
 ## Basic guidelines
 
 Follow these guidelines when formatting code samples:
 
 - **Follow the indentation guidelines in the relevant
-  [code style guide](https://developers.google.com/style/code-samples#coding)** . For most programming languages, this means using
+  [code style guide](https://developers.google.com/style/code-samples.md.txt#coding)** . For most programming languages, this means using
   spaces instead of tabs and using two spaces for each indentation level. However, some contexts
   use four spaces for each indentation level, and some contexts use tabs. This guidance applies to
-  formatting code samples, not to [formatting commands](https://developers.google.com/style/code-syntax#formatting-a-command).
+  formatting code samples, not to [formatting commands](https://developers.google.com/style/code-syntax.md.txt#formatting-a-command).
 
 - **Wrap lines** at 80 characters. If you expect readers to have a relatively narrow
   browser window or to print out your document, consider wrapping at a smaller number of
@@ -87,7 +87,7 @@ following code sample shows how to use the `get` method. For
 information about other methods, see \[link\]: \[sample\]
 
 For more information about how to introduce code samples, see
-[Document command-line syntax](https://developers.google.com/style/code-syntax).
+[Document command-line syntax](https://developers.google.com/style/code-syntax.md.txt).
 
 ## Code style guides
 

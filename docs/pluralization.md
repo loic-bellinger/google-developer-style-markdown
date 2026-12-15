@@ -9,7 +9,7 @@ In general, follow the standard rules for pluralization in US English and use th
 plural form of a word in most cases. Avoid using *'s* to form a plural to avoid confusing
 a plural with a possessive or contraction.
 
-For more information, see [Contractions](https://developers.google.com/style/contractions) and [Possessives](https://developers.google.com/style/possessives).
+For more information, see [Contractions](https://developers.google.com/style/contractions.md.txt) and [Possessives](https://developers.google.com/style/possessives.md.txt).
 
 ## Singular and plural
 
@@ -48,7 +48,7 @@ system warning is triggered.
 Recommended: If any one test fails, a
 system warning is triggered.
 
-See also [Plurals in parentheses](https://developers.google.com/style/pluralization#plurals-in-parentheses).
+See also [Plurals in parentheses](https://developers.google.com/style/pluralization.md.txt#plurals-in-parentheses).
 
 Use a singular after *more than one*, not a plural.
 
@@ -59,7 +59,7 @@ instance at a time.
 
 In general, treat acronyms, initialisms, and other abbreviations as regular words when making
 them plural. Avoid using *'s* to form the plural to help distinguish the plural form from the
-possessive. For more information, see [Possessives](https://developers.google.com/style/possessives).
+possessive. For more information, see [Possessives](https://developers.google.com/style/possessives.md.txt).
 
 Recommended: APIs, SKEs, and IDEs
 
@@ -71,7 +71,7 @@ If the acronym, initialism, or abbreviation ends in *s*, *sh*, *ch*, or
 *BMXes*.
 
 > [!NOTE]
-> **Note:** Forming a plural using *'s* can be ambiguous or confusing to readers and might cause issues in translation. For more information, see [Write for a global audience](https://developers.google.com/style/translation).
+> **Note:** Forming a plural using *'s* can be ambiguous or confusing to readers and might cause issues in translation. For more information, see [Write for a global audience](https://developers.google.com/style/translation.md.txt).
 
 When spelling out a term, make sure that both the spelled-out term and abbreviation match,
 with both either being a plural or singular.
@@ -105,12 +105,12 @@ Make sure to include a space, preferably a nonbreaking space, between the number
 abbreviation. For more information, see [Spaces in units of
 measurement](https://developers.google.com/style/units-of-measure#spaces-in-units-of-measurement).
 
-For more information, see [Abbreviations](https://developers.google.com/style/abbreviations).
+For more information, see [Abbreviations](https://developers.google.com/style/abbreviations.md.txt).
 
 ## Plural product and feature names
 
 In general, don't form a plural or possessive for the trademark of a product, feature, or
-company name. For more information, see [Use trademarks only as modifiers](https://developers.google.com/style/trademarks#use-trademarks-only-as-modifiers) and
+company name. For more information, see [Use trademarks only as modifiers](https://developers.google.com/style/trademarks.md.txt#use-trademarks-only-as-modifiers) and
 [Product, feature, and company
 names](https://developers.google.com/style/possessives#product,-feature,-and-company-names).
 
@@ -144,5 +144,5 @@ indicate both, use *one or more*.
 
 ## Plural pronouns
 
-For information about plural pronouns like *we*, *you*, and *they*, see [Pronouns](https://developers.google.com/style/pronouns) and [Second person and first
+For information about plural pronouns like *we*, *you*, and *they*, see [Pronouns](https://developers.google.com/style/pronouns.md.txt) and [Second person and first
 person](https://developers.google.com/style/person).

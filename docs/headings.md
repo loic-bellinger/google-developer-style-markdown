@@ -3,6 +3,8 @@ title: "Headings and titles"
 source: https://developers.google.com/style/headings
 ---
 
+# Headings and titles
+
 Use sentence case for headings and titles. Use descriptive headings and titles because they help
 a reader navigate their browser and the page. It's easier to jump between pages and sections of a
 page if the headings and titles are unique.
@@ -18,7 +20,7 @@ the section.
 |---|---|---|
 | For a task-based heading, start with a [*bare infinitive*](https://wikipedia.org/wiki/Infinitive#English), also known as a *plain form* or [*base form*](https://wikipedia.org/wiki/English_verbs#Base_form) verb. In English, the *imperative mood* also uses the base form verb, so it looks the same as the bare infinitive. Task-based headings are frequently used in quickstarts, how-to documents, and tutorials. | Create an instance | Creating an instance |
 | For a conceptual or non-task-based heading, use a [*noun phrase*](https://wikipedia.org/wiki/Noun_phrase) that doesn't start with an *-ing* verb. Noun-phrase headings are frequently used in concept documentation. | Migration to Google Cloud | Migrating to Google Cloud |
-| If a section is not required for all users or scenarios, use the *Optional:* prefix in the heading. This prefix signals when the section information applies only to a specific configuration or use case. For information about optional steps in a procedure, see [Optional steps](https://developers.google.com/style/procedures#optional-steps). | Optional: Customize your alias | Customize your alias (optional) |
+| If a section is not required for all users or scenarios, use the *Optional:* prefix in the heading. This prefix signals when the section information applies only to a specific configuration or use case. For information about optional steps in a procedure, see [Optional steps](https://developers.google.com/style/procedures.md.txt#optional-steps). | Optional: Customize your alias | Customize your alias (optional) |
 
 ### Title phrasing
 
@@ -113,19 +115,19 @@ notebook. Its title starts with a bare infinitive.
 The following sections list and define our writing standards for capitalization,
 abbreviations, and technical elements in headings. In general, guidance
 that applies to standard text also applies to headings---for example,
-[contractions](https://developers.google.com/style/contractions) and [articles](https://developers.google.com/style/articles).
+[contractions](https://developers.google.com/style/contractions.md.txt) and [articles](https://developers.google.com/style/articles.md.txt).
 
 ### Syntax and capitalization
 
 - **Use sentence case** for all headings and titles. For more information, see [Capitalization in titles and
   headings](https://developers.google.com/style/capitalization#capitalization-in-titles-and-headings).
 - **Keep punctuation simple**. Punctuation can be a sign that your heading is too complicated. Consider rewriting.
-- **Limit abbreviations** . Only use an abbreviation of a word in a page title or heading if it's the more commonly known version of the word. If you do so, define the abbreviation in the first instance of the word in a paragraph. You can define the abbreviation in the page title or heading, but consider if the additional length adds value. For SEO, use the more prominent version of a term in headings. For more information, see [Abbreviations](https://developers.google.com/style/abbreviations).
+- **Limit abbreviations** . Only use an abbreviation of a word in a page title or heading if it's the more commonly known version of the word. If you do so, define the abbreviation in the first instance of the word in a paragraph. You can define the abbreviation in the page title or heading, but consider if the additional length adds value. For SEO, use the more prominent version of a term in headings. For more information, see [Abbreviations](https://developers.google.com/style/abbreviations.md.txt).
 
 ### Formatting and code
 
 - **Don't use numbers in headings** to indicate a sequence of sections. Instead, rely on heading hierarchy and order to indicate sequence.
-- **Avoid code items in headings** . If you must mention a code item in a heading, add a descriptive noun to the item in code font. For more information, see [Grammatical treatment of code elements](https://developers.google.com/style/code-in-text#grammatical-treatment-of-code-elements).
+- **Avoid code items in headings** . If you must mention a code item in a heading, add a descriptive noun to the item in code font. For more information, see [Grammatical treatment of code elements](https://developers.google.com/style/code-in-text.md.txt#grammatical-treatment-of-code-elements).
 - **Don't put links in headings**. A link can easily be confused as a style applied to the heading instead of a link.
 
 ### Hierarchy and structure

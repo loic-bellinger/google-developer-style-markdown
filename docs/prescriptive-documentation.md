@@ -3,6 +3,8 @@ title: "Prescriptive documentation"
 source: https://developers.google.com/style/prescriptive-documentation
 ---
 
+# Prescriptive documentation
+
 Write prescriptive documentation.
 
 *Prescriptive* (or *opinionated*) documentation recommends a way to achieve tasks
@@ -14,7 +16,7 @@ Prescriptive writing affects several aspects of documentation:
 
 - **The purpose and structure of a document**. Prescriptive documentation states a clear, specific purpose. Headings and content are written with that purpose in mind.
 - **Example scenarios and procedures**. Scenarios and procedures reflect the use cases that are most likely relevant to the readers.
-- **Sample commands** . Prescriptive documentation provides commands and arguments that accomplish the task for the most common use case. For more information about documenting command-line options, see [Optional arguments in click-to-copy commands](https://developers.google.com/style/code-syntax#click-to-copy-commands).
+- **Sample commands** . Prescriptive documentation provides commands and arguments that accomplish the task for the most common use case. For more information about documenting command-line options, see [Optional arguments in click-to-copy commands](https://developers.google.com/style/code-syntax.md.txt#click-to-copy-commands).
 
 For instance, best practice documents are typically prescriptive documents. For an example, see
 [Operations best practices](https://cloud.google.com/architecture/security-foundations/operation-best-practices).
@@ -43,7 +45,7 @@ outcome is *expected* versus *possible*, or a state is *actual* versus
   - "If the value is false, follow these steps to change it to true."
 
   For information about clarifying who's performing an action, see
-  [Active voice](https://developers.google.com/style/voice).
+  [Active voice](https://developers.google.com/style/voice.md.txt).
 
 Recommended: Ensure that the
 Classroom Share Button conforms to our min-max size guidelines and related
@@ -67,4 +69,4 @@ new project or an existing one, here's what you should do.
 
 ## More resources
 
-- See also [can](https://developers.google.com/style/word-list#can), [could](https://developers.google.com/style/word-list#could), [may](https://developers.google.com/style/word-list#may), [might](https://developers.google.com/style/word-list#might), [must](https://developers.google.com/style/word-list#must), and [would](https://developers.google.com/style/word-list#would) in the word list.
+- See also [can](https://developers.google.com/style/word-list.md.txt#can), [could](https://developers.google.com/style/word-list.md.txt#could), [may](https://developers.google.com/style/word-list.md.txt#may), [might](https://developers.google.com/style/word-list.md.txt#might), [must](https://developers.google.com/style/word-list.md.txt#must), and [would](https://developers.google.com/style/word-list.md.txt#would) in the word list.

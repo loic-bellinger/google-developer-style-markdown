@@ -3,9 +3,11 @@ title: "Procedures"
 source: https://developers.google.com/style/procedures
 ---
 
+# Procedures
+
 A procedure is a sequence of numbered steps for accomplishing a task. For information about
 lists of items that aren't part of a procedure, see the
-[Lists](https://developers.google.com/style/lists) page.
+[Lists](https://developers.google.com/style/lists.md.txt) page.
 
 ## Introductory sentences
 
@@ -32,7 +34,7 @@ Also recommended: To customize the buttons, do the following:
 Not recommended: To customize the
 buttons:
 
-For more information about introducing lists, see [Lists](https://developers.google.com/style/lists#introductory-sentences-for-lists).
+For more information about introducing lists, see [Lists](https://developers.google.com/style/lists.md.txt#introductory-sentences-for-lists).
 
 ## Single-step procedures
 
@@ -52,10 +54,10 @@ To modify a chart, do the following:
 In a numbered procedure, sub-steps are labeled with lowercase letters, and
 sub-sub-steps get lowercase Roman numerals.
 
-When a step has sub-steps, treat the step like an [introductory sentence](https://developers.google.com/style/procedures#introductory-sentences): put a colon or a
+When a step has sub-steps, treat the step like an [introductory sentence](https://developers.google.com/style/procedures.md.txt#introductory-sentences): put a colon or a
 period at the end of the step, as appropriate.
 
-For more information about lists, see [Lists](https://developers.google.com/style/lists#introductory-sentences-for-lists).
+For more information about lists, see [Lists](https://developers.google.com/style/lists.md.txt#introductory-sentences-for-lists).
 Recommended:
 
 1. To add a VM instance, do the following:
@@ -75,12 +77,12 @@ To document a complex procedural step, use the following order:
 3. Explain any placeholders that are used in the command.
 
    For more information, see
-   [Formatting placeholders](https://developers.google.com/style/placeholders).
+   [Formatting placeholders](https://developers.google.com/style/placeholders.md.txt).
 4. Explain the command in more detail, if necessary.
 5. List the output of the command, if necessary.
 
    For more information, see
-   [Output from commands](https://developers.google.com/style/code-syntax#output).
+   [Output from commands](https://developers.google.com/style/code-syntax.md.txt#output).
 6. In a separate paragraph, explain [the result of an
    action](https://developers.google.com/style/procedures#steps-with-results-or-justifications), or any output, if necessary.
 
@@ -150,7 +152,7 @@ Recommended:
 
 Also recommended:
 
-1. [Create a user as you did in the previous step.](https://developers.google.com/style/procedures#)
+1. [Create a user as you did in the previous step.](https://developers.google.com/style/procedures.md.txt#)
 
 ## Optional steps
 
@@ -164,7 +166,7 @@ Not recommended:
 
 1. (Optional) Type an arbitrary string ...
 
-For information about optional sections, see [Heading and title text](https://developers.google.com/style/headings#heading-and-title-text).
+For information about optional sections, see [Heading and title text](https://developers.google.com/style/headings.md.txt#heading-and-title-text).
 
 ## Steps that say where to complete a task
 
@@ -243,7 +245,7 @@ Not recommended:
 2. In the **New file** dialog, click **Next**.
 
 For information about describing output, see
-[Output from commands](https://developers.google.com/style/code-syntax#output).
+[Output from commands](https://developers.google.com/style/code-syntax.md.txt#output).
 
 Other steps benefit from including a justification for why the step is
 important. State the action first and the justification second.
@@ -262,14 +264,14 @@ Recommended:
 | Set the context (such as a tool or an environment) in which the reader performs a procedure. If there are multiple headings associated with a set of procedures, restate the context of the procedure in the first step, even if the context is the same as in the previous procedure. | In Cloud Shell, connect to the development cluster. In the Google Cloud console, go to the **BigQuery** page. |   |
 | Write in the order that the reader needs to follow. State the location of the action before stating the action. | In Google Docs, click **File \> New \> Document**. In the Google Cloud console, go to the **Monitoring** page. | Click **File \> New \> Document** in Google Docs. Go to the **Monitoring** page in the Google Cloud console. |
 | State the purpose or goal of the action before stating the action. | To start a new document, click **File \> New \> Document**. | Click **File \> New \> Document** to start a new document. |
-| Don't use directional language to orient the reader, such as *above*, *below*, or *right-hand side*. This type of language doesn't work well for accessibility or for localization. If a UI element is hard to find, provide a screenshot. For information about documenting icons, see [Buttons and icons](https://developers.google.com/style/ui-elements#buttons). | Click **Menu**. In the preceding diagram,... In the following diagram,... | Click the button with three lines. In the above diagram, ... In the diagram below, ... |
+| Don't use directional language to orient the reader, such as *above*, *below*, or *right-hand side*. This type of language doesn't work well for accessibility or for localization. If a UI element is hard to find, provide a screenshot. For information about documenting icons, see [Buttons and icons](https://developers.google.com/style/ui-elements.md.txt#buttons). | Click **Menu**. In the preceding diagram,... In the following diagram,... | Click the button with three lines. In the above diagram, ... In the diagram below, ... |
 | Don't use *please*. | To open a document, click **File \> Open**. | To open a document, please click **File \> Open**. |
 | Avoid using *run the following command* to introduce code. Instead, focus on what the command does. | In Cloud Shell, deploy the load generator:... Define a firewall rule to allow internal traffic:... | In Cloud Shell, deploy the load generator by running the following command:... Run the following command:... |
 | If the reader must press **Enter** after a step, then include that instruction as part of the step. | Click the search box, type `custom function`, and then press **Enter**. | 1. Click the search box and type `custom function`. 2. Press **Enter**. |
 | Don't include keyboard shortcuts. | Copy the command, and then paste it... | Press Ctrl+C, and then press Ctrl+V... |
 | When there's more than one way to do something, give only the best way. Giving alternate ways can confuse readers. |   |   |
-| If your procedure includes code samples, see how to format [code samples](https://developers.google.com/style/code-samples). |   |   |
-| If your procedure includes commands, see how to format [commands](https://developers.google.com/style/code-syntax#formatting-a-command). |   |   |
+| If your procedure includes code samples, see how to format [code samples](https://developers.google.com/style/code-samples.md.txt). |   |   |
+| If your procedure includes commands, see how to format [commands](https://developers.google.com/style/code-syntax.md.txt#formatting-a-command). |   |   |
 | Ensure that the reader has the information that they need in order to prepare for the task ahead of time. Having information in advance supports task management, executive functioning, memory, and emotional regulation. | The following hardware and software are required:... |   |
 | Include as few steps as possible to complete the task. Limit interruptions in the path. |   |   |
 | Focus on one reader decision at a time. Separate each instruction by making each instruction a separate list item. |   |   |

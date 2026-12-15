@@ -7,9 +7,9 @@ source: https://developers.google.com/style/dashes
 
 This page explains when to use em dashes. For information about hyphens, see the following:
 
-- [Hyphens](https://developers.google.com/style/hyphens)
-- [Ranges of numbers](https://developers.google.com/style/numbers#ranges-of-numbers)
-- [Ranges of numbers with units](https://developers.google.com/style/units-of-measure#ranges)
+- [Hyphens](https://developers.google.com/style/hyphens.md.txt)
+- [Ranges of numbers](https://developers.google.com/style/numbers.md.txt#ranges-of-numbers)
+- [Ranges of numbers with units](https://developers.google.com/style/units-of-measure.md.txt#ranges)
 
 ## Em dashes
 
@@ -51,16 +51,16 @@ used in Canada and a few other places. For now, only use the em dash.
 Don't use. Instead, use a hyphen or the word *to*. For more information, see
 the following:
 
-- [Ranges of numbers with units](https://developers.google.com/style/units-of-measure#ranges)
-- [Range of numbers](https://developers.google.com/style/hyphens#number-range)
+- [Ranges of numbers with units](https://developers.google.com/style/units-of-measure.md.txt#ranges)
+- [Range of numbers](https://developers.google.com/style/hyphens.md.txt#number-range)
 
 ## Colons instead of dashes in description lists
 
 Another common but nonstandard construction is to use an em dash, an en dash, or a hyphen
 surrounded by spaces to separate an item and its description. Instead, use
-[a colon or a period](https://developers.google.com/style/lists#description-lists-that-use-run-in-headings).
+[a colon or a period](https://developers.google.com/style/lists.md.txt#description-lists-that-use-run-in-headings).
 For a series of items, use
-[an HTML description list](https://developers.google.com/style/lists#description-lists) (`<dl>`).
+[an HTML description list](https://developers.google.com/style/lists.md.txt#description-lists) (`<dl>`).
 
 Recommended: Example: This is an
 example.

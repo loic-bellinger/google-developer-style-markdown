@@ -6,7 +6,7 @@ source: https://developers.google.com/style/dates-times
 # Dates and times
 
 Expressing dates and times in a clear and unambiguous way helps support
-[writing for a global audience](https://developers.google.com/style/translation) and reduces
+[writing for a global audience](https://developers.google.com/style/translation.md.txt) and reduces
 confusion.
 
 ## Express times

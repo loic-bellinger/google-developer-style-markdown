@@ -3,13 +3,15 @@ title: "Command-line syntax"
 source: https://developers.google.com/style/code-syntax
 ---
 
+# Document command-line syntax
+
 This page shows how to document command-line commands and their arguments. For more
 information about formatting code that appears in text, placeholders, and code samples, see the
 following links:
 
-- [Code in text](https://developers.google.com/style/code-in-text)
-- [Formatting placeholders](https://developers.google.com/style/placeholders)
-- [Code samples](https://developers.google.com/style/code-samples)
+- [Code in text](https://developers.google.com/style/code-in-text.md.txt)
+- [Formatting placeholders](https://developers.google.com/style/placeholders.md.txt)
+- [Code samples](https://developers.google.com/style/code-samples.md.txt)
 
 ## Best practices
 
@@ -33,16 +35,16 @@ following best practices:
   click-to-copy example.
 
   Some command examples contain
-  [optional arguments](https://developers.google.com/style/code-syntax#optional-arguments),
-  [mutually exclusive arguments](https://developers.google.com/style/code-syntax#set-of-two-arguments), or
-  [repeated arguments](https://developers.google.com/style/code-syntax#arguments-that-can-repeat)
+  [optional arguments](https://developers.google.com/style/code-syntax.md.txt#optional-arguments),
+  [mutually exclusive arguments](https://developers.google.com/style/code-syntax.md.txt#set-of-two-arguments), or
+  [repeated arguments](https://developers.google.com/style/code-syntax.md.txt#arguments-that-can-repeat)
   that are indicated by square brackets (`[]`), pipes (`|`),
   braces (`{}`), and ellipses (`...`). These characters can break
   commands if they're not first removed. For that reason, avoid using these
   arguments in click-to-copy examples.
 
   For more information, see the
-  [Optional arguments in click-to-copy commands](https://developers.google.com/style/code-syntax#click-to-copy-commands)
+  [Optional arguments in click-to-copy commands](https://developers.google.com/style/code-syntax.md.txt#click-to-copy-commands)
   section of this document.
 
 ## Format a command
@@ -62,9 +64,9 @@ To format a command with multiple elements, do the following:
 
   - Linux or Cloud Shell: A backslash typically preceded with a space (` \`)
   - Windows: A caret preceded with a space (` ^`)
-- Format placeholder text with [placeholders](https://developers.google.com/style/placeholders).
-- Follow the command line with a descriptive list of the placeholders used in the command line. For more information, see [Explaining placeholders](https://developers.google.com/style/placeholders#explain-placeholders).
-- When documenting a command-line option or argument, use end puctuation for complete sentences. Don't use end punctuation for single words or noun phrases, unless there is a mix of sentences and noun phrases. This guidance is similar to [end punctuation in lists](https://developers.google.com/style/lists#capitalization-and-end-punctuation). For more information, see [Google AIP guidelines for documentation](https://google.aip.dev/192#style).
+- Format placeholder text with [placeholders](https://developers.google.com/style/placeholders.md.txt).
+- Follow the command line with a descriptive list of the placeholders used in the command line. For more information, see [Explaining placeholders](https://developers.google.com/style/placeholders.md.txt#explain-placeholders).
+- When documenting a command-line option or argument, use end puctuation for complete sentences. Don't use end punctuation for single words or noun phrases, unless there is a mix of sentences and noun phrases. This guidance is similar to [end punctuation in lists](https://developers.google.com/style/lists.md.txt#capitalization-and-end-punctuation). For more information, see [Google AIP guidelines for documentation](https://google.aip.dev/192#style).
 
 When you're documenting a `bash` or `sh` command, follow the
 [quotation mark style](https://google.github.io/styleguide/shellguide.html#s5.7-quoting)
@@ -133,8 +135,8 @@ optional argument, enclose each item in its own set of square brackets.
 
 Avoid using optional arguments in click-to-copy code examples. For best practices on documenting
 optional arguments with click-to-copy commands, see the
-[Best practices](https://developers.google.com/style/code-syntax#best-practices) and
-[Optional arguments in click-to-copy commands](https://developers.google.com/style/code-syntax#click-to-copy-commands)
+[Best practices](https://developers.google.com/style/code-syntax.md.txt#best-practices) and
+[Optional arguments in click-to-copy commands](https://developers.google.com/style/code-syntax.md.txt#click-to-copy-commands)
 sections of this document.
 
 In the following example, `GROUP` is required, but
@@ -152,8 +154,8 @@ choice, use a pipe (`|`).
 
 Avoid using mutually exclusive arguments in click-to-copy code examples. For best practices on
 documenting mutually exclusive arguments with click-to-copy commands, see the
-[Best practices](https://developers.google.com/style/code-syntax#best-practices) and
-[Optional arguments in click-to-copy commands](https://developers.google.com/style/code-syntax#click-to-copy-commands)
+[Best practices](https://developers.google.com/style/code-syntax.md.txt#best-practices) and
+[Optional arguments in click-to-copy commands](https://developers.google.com/style/code-syntax.md.txt#click-to-copy-commands)
 sections of this document.
 
 In the following example, choose either `FILE_1` or `FILE_2`:
@@ -181,8 +183,8 @@ values for the argument.
 
 Avoid using an ellipsis in click-to-copy code examples. For best practices on documenting optional
 arguments with click-to-copy commands, see the
-[Best practices](https://developers.google.com/style/code-syntax#best-practices) and
-[Optional arguments in click-to-copy commands](https://developers.google.com/style/code-syntax#click-to-copy-commands)
+[Best practices](https://developers.google.com/style/code-syntax.md.txt#best-practices) and
+[Optional arguments in click-to-copy commands](https://developers.google.com/style/code-syntax.md.txt#click-to-copy-commands)
 sections of this document.
 
 In this example, the reader can specify multiple instances of the optional
@@ -194,15 +196,15 @@ gcloud dns GROUP [GLOBAL_FLAG ...]
 
 ## Optional arguments in click-to-copy commands
 
-[Optional arguments](https://developers.google.com/style/code-syntax#optional-arguments),
-[mutually exclusive arguments](https://developers.google.com/style/code-syntax#set-of-two-arguments), and
-[repeated arguments](https://developers.google.com/style/code-syntax#arguments-that-can-repeat)
+[Optional arguments](https://developers.google.com/style/code-syntax.md.txt#optional-arguments),
+[mutually exclusive arguments](https://developers.google.com/style/code-syntax.md.txt#set-of-two-arguments), and
+[repeated arguments](https://developers.google.com/style/code-syntax.md.txt#arguments-that-can-repeat)
 contain characters (such as square brackets, curly braces, pipes, and ellipses) that can break
 commands if the reader doesn't remove them. Avoid using these types of arguments in click-to-copy
 commands. Instead, choose one of the following approaches:
 
 - **Remove the optional arguments** . As a best practice,
-  [use only the necessary arguments](https://developers.google.com/style/code-syntax#best-practices)
+  [use only the necessary arguments](https://developers.google.com/style/code-syntax.md.txt#best-practices)
   to complete the task for the most common use case. If possible, remove optional arguments from
   the command; always provide a link to the command reference for the command, where readers can
   find the full list of options. For more information, check with product management or a
@@ -332,8 +334,8 @@ For more information about presenting output, also see the following:
 
 - For more information about how to present output in procedures, see [Order of multiple
   components in a step](https://developers.google.com/style/procedures#order-of-multiple-components-in-a-step).
-- For more information about using placeholders in output, see [Placeholders in output](https://developers.google.com/style/placeholders#placeholders-in-output).
-- For more information about using examples such as domain names and IP addresses in output, see [Example domains and names](https://developers.google.com/style/examples).
+- For more information about using placeholders in output, see [Placeholders in output](https://developers.google.com/style/placeholders.md.txt#placeholders-in-output).
+- For more information about using examples such as domain names and IP addresses in output, see [Example domains and names](https://developers.google.com/style/examples.md.txt).
 
 ## Command-line terminology
 

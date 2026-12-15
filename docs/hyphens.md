@@ -3,6 +3,8 @@ title: "Hyphens"
 source: https://developers.google.com/style/hyphens
 ---
 
+# Hyphens
+
 Use a hyphen (-) when needed for clarity. A hyphen can separate parts of words to avoid
 misreadings, and it can combine terms when they should be read as a unit.
 
@@ -20,15 +22,15 @@ sure whether to hyphenate a term, in addition to reviewing the guidelines on thi
 following sources (in this order):
 
 1. The documentation that you're working with. If there's an established convention for hyphenating a term in a particular documentation set, follow that convention.
-2. The [word list](https://developers.google.com/style/word-list) in this style guide.
+2. The [word list](https://developers.google.com/style/word-list.md.txt) in this style guide.
 3. The [Merriam-Webster
    dictionary](https://www.merriam-webster.com/).
 
 As always, deviate from our guidance when it serves your readers. For
-more information, see [Break the rules](https://developers.google.com/style#rules).
+more information, see [Break the rules](https://developers.google.com/style.md.txt#rules).
 
 > [!NOTE]
-> **Note** : Don't use a hyphen (-) or a double hyphen (--) in place of a dash (---). The dash is a distinct punctuation mark that has different uses. For more information, see [Dashes](https://developers.google.com/style/dashes).
+> **Note** : Don't use a hyphen (-) or a double hyphen (--) in place of a dash (---). The dash is a distinct punctuation mark that has different uses. For more information, see [Dashes](https://developers.google.com/style/dashes.md.txt).
 >
 > <br />
 >
@@ -94,7 +96,7 @@ Recommended: workaround
 
 #### Exceptions
 
-Our [word list](https://developers.google.com/style/word-list) includes exceptions for
+Our [word list](https://developers.google.com/style/word-list.md.txt) includes exceptions for
 well-established terms that commonly use a hyphen or a space, such as
 *multi-region* and *style sheet*. In some cases, we note that noun,
 verb, and adjective versions of a word are treated differently.
@@ -159,7 +161,7 @@ disk` (200 GB disk)
 Recommended:
 `50&nbsp;Mbps connection` (50 Mbps connection)
 
-For more information, see [Units of measurement](https://developers.google.com/style/units-of-measure).
+For more information, see [Units of measurement](https://developers.google.com/style/units-of-measure.md.txt).
 
 #### Exceptions
 
@@ -172,7 +174,7 @@ Not recommended: Publicly-available
 implementations
 
 Don't use hyphens in compounds that are conventionally not hyphenated. Follow the
-guidance in the [word list](https://developers.google.com/style/word-list)
+guidance in the [word list](https://developers.google.com/style/word-list.md.txt)
 or check the convention in the documentation that you're working with.
 
 Recommended: A managed
@@ -206,7 +208,7 @@ for the currently authorized user.
 #### Exceptions
 
 Some compound terms are always hyphenated, even if they follow a verb. To
-check, look the term up in the [word list](https://developers.google.com/style/word-list). If it isn't in the
+check, look the term up in the [word list](https://developers.google.com/style/word-list.md.txt). If it isn't in the
 list, check the [Merriam-Webster dictionary](https://www.merriam-webster.com/).
 As always, follow the convention in the documentation that you're working with.
 
@@ -234,7 +236,7 @@ Use a hyphen, not an en dash (`&ndash;`),
 to indicate a range of numbers. If a hyphen introduces ambiguity, use words such as
 *from*, *to*, and *through* for clarity. Don't mix hyphens with words.
 For information about how to represent a range of numbers that includes units, see
-[Ranges of numbers with units](https://developers.google.com/style/units-of-measure#ranges).
+[Ranges of numbers with units](https://developers.google.com/style/units-of-measure.md.txt#ranges).
 
 Recommended: 8-20 files
 
@@ -247,7 +249,7 @@ Not recommended: from 8-20 files
 ## Spaces around hyphens
 
 Never place a space on either side of a hyphen except when using a
-[suspended hyphen](https://developers.google.com/style/hyphens#suspended-hyphens), in which case you can leave a space after
+[suspended hyphen](https://developers.google.com/style/hyphens.md.txt#suspended-hyphens), in which case you can leave a space after
 (but not before) the hyphen.
 
 ## Suspended hyphens

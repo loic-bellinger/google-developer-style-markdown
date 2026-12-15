@@ -5,7 +5,7 @@ source: https://developers.google.com/style/contractions
 
 # Contractions
 
-In general, we write our documentation in an [informal tone](https://developers.google.com/style/tone), so we
+In general, we write our documentation in an [informal tone](https://developers.google.com/style/tone.md.txt), so we
 recommend using common two-word contractions such as *you're*, *don't*, and
 *there's*.
 

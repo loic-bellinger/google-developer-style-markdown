@@ -9,7 +9,7 @@ Don't use real domain names, email addresses, or people's names in your examples
 personally identifiable information (PII), such as domain names, email addresses,
 phone numbers, people's names, project names, or credit card numbers. You can
 provide imaginary (fictitious) examples or use
-[placeholders](https://developers.google.com/style/placeholders), like
+[placeholders](https://developers.google.com/style/placeholders.md.txt), like
 `USER_ID` or `EMAIL_ADDRESS`.
 
 ## Example domain names
@@ -40,8 +40,8 @@ are encoded using Punycode. For example, `http://مثال.إختبار` is encod
 
 If you need a generic email address, use one of the domains listed
 in
-[Example domain names](https://developers.google.com/style/examples#example-domain-names)
-and one of the names listed in [Example person names](https://developers.google.com/style/examples#example-person-names)---for
+[Example domain names](https://developers.google.com/style/examples.md.txt#example-domain-names)
+and one of the names listed in [Example person names](https://developers.google.com/style/examples.md.txt#example-person-names)---for
 example, dana@example.com. It's OK to use generic addresses like support@example.net. Don't use
 person names, product names, or made-up names in email addresses.
 
@@ -96,7 +96,7 @@ Your audience includes different kinds of people, including people with differen
 cultural contexts, and backgrounds, so strive to include a variety of people in your examples
 as well.
 
-Use the [gender-neutral singular pronouns](https://developers.google.com/style/pronouns#gender-neutral-pronouns)
+Use the [gender-neutral singular pronouns](https://developers.google.com/style/pronouns.md.txt#gender-neutral-pronouns)
 *they*, *their*, and *theirs*
 whenever possible, and avoid specifying gender unless it is integral to the information you
 are communicating. Avoid examples that depend on a gender binary. However, if you do write an
@@ -118,7 +118,7 @@ refers to a technical specification that uses those characters. If you use the A
 characters in a document, use only names from that cast of characters.
 
 For further guidance, see the section of this guide on
-[writing inclusive documentation](https://developers.google.com/style/inclusive-documentation).
+[writing inclusive documentation](https://developers.google.com/style/inclusive-documentation.md.txt).
 
 ## Example company names
 
@@ -138,7 +138,7 @@ Never use a real phone number in examples.
 <br />
 
 For information about formatting, see
-[Format phone numbers in HTML or Markdown](https://developers.google.com/style/phone-numbers#format-phone-numbers).
+[Format phone numbers in HTML or Markdown](https://developers.google.com/style/phone-numbers.md.txt#format-phone-numbers).
 
 ## Example IP addresses
 

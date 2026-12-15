@@ -3,6 +3,8 @@ title: "Units of measurement"
 source: https://developers.google.com/style/units-of-measure
 ---
 
+# Units of measurement
+
 Put a nonbreaking space (`&nbsp;`) between the number and the unit.
 
 ## Spaces in units of measurement
@@ -12,9 +14,9 @@ nonbreaking space between the number and the unit. This guidance applies in both
 HTML and Markdown.
 
 For guidance about when to spell out units, see the
-[Abbreviations](https://developers.google.com/style/abbreviations#spelling-out) page.
+[Abbreviations](https://developers.google.com/style/abbreviations.md.txt#spelling-out) page.
 
-For guidance about whether to hyphenate, see the [Hyphens](https://developers.google.com/style/hyphens#compounds)
+For guidance about whether to hyphenate, see the [Hyphens](https://developers.google.com/style/hyphens.md.txt#compounds)
 page.
 Recommended: `64&nbsp;GB` (64 GB)
 
@@ -26,10 +28,10 @@ Not recommended: `64 GB`
 
 Not recommended: 64GB
 
-For more information about making abbreviations plural, see [Plural abbreviations](https://developers.google.com/style/pluralization#making-abbreviations-plural).
+For more information about making abbreviations plural, see [Plural abbreviations](https://developers.google.com/style/pluralization.md.txt#making-abbreviations-plural).
 
 However, when the unit of measure is money or percent or degrees of an angle,
-don't use a space. For more information, see [Currency](https://developers.google.com/style/units-of-measure#currency).
+don't use a space. For more information, see [Currency](https://developers.google.com/style/units-of-measure.md.txt#currency).
 Recommended: $10
 
 Recommended: £25
@@ -80,7 +82,7 @@ Recommended:
 In a range of numbers, repeat the unit for each number. *Unit* includes both symbols (like
 the degree symbol (º)) and abbreviations (like *MB* for megabytes) but not nouns
 (like *file*). For more information, see
-[Range of numbers](https://developers.google.com/style/hyphens#number-range).
+[Range of numbers](https://developers.google.com/style/hyphens.md.txt#number-range).
 
 Use the word *to* between the numbers, rather than a hyphen. A hyphen
 can be misinterpreted as a subtraction sign.
@@ -153,9 +155,9 @@ table lists common types of
 | GB (gigabyte, or 1000^3^ bytes) | GiB (gibibyte, or 1024^3^ bytes) |
 
 For more information about abbreviating measurement terms, see
-[When to spell out a term](https://developers.google.com/style/abbreviations#spelling-out).
+[When to spell out a term](https://developers.google.com/style/abbreviations.md.txt#spelling-out).
 
 ## More resources
 
-- [Mathematical notation](https://developers.google.com/style/mathematical-notation)
-- [Numbers](https://developers.google.com/style/numbers)
+- [Mathematical notation](https://developers.google.com/style/mathematical-notation.md.txt)
+- [Numbers](https://developers.google.com/style/numbers.md.txt)

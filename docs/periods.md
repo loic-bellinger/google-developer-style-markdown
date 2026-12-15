@@ -14,7 +14,7 @@ Whether to end a list item with a period depends on several factors, including
 the kind of list that the item appears in.
 
 For details about how to use periods in lists, see the
-[Capitalization and end punctuation](https://developers.google.com/style/lists#capitalization-and-end-punctuation)
+[Capitalization and end punctuation](https://developers.google.com/style/lists.md.txt#capitalization-and-end-punctuation)
 section of the "Lists" page.
 
 ## Periods with URLs
@@ -25,7 +25,7 @@ tell whether the period is part of the URL.
 To indicate that the punctuating period isn't part of the URL, try one of the
 following techniques:
 
-- Whenever possible, avoid putting [URLs in text](https://developers.google.com/style/cross-references#urls).
+- Whenever possible, avoid putting [URLs in text](https://developers.google.com/style/cross-references.md.txt#urls).
 - Rewrite the sentence so that the URL isn't at the end of the sentence.
 - Put the URL on a separate line from the text, omitting the final period.
 
@@ -53,7 +53,7 @@ When a sentence ends with material inside quotation marks, place the period
 inside the quotation marks even if the period isn't part of the material inside
 the quotation marks. An exception to this guideline applies if you're using quotation marks around
 a keyword or other literal string. For more information, see
-[Commas and periods with quotation marks](https://developers.google.com/style/quotation-marks#commas-and-periods-with-quotation-marks).
+[Commas and periods with quotation marks](https://developers.google.com/style/quotation-marks.md.txt#commas-and-periods-with-quotation-marks).
 
 Recommended: ... you might say "Fixed typo."
 
@@ -78,28 +78,28 @@ Recommended: App Engine applications are
 easy to create, easy to maintain, and easy to scale. (With App Engine, there are
 no servers for you to maintain.)
 
-For more information, see [Parentheses](https://developers.google.com/style/parentheses).
+For more information, see [Parentheses](https://developers.google.com/style/parentheses.md.txt).
 
 ## Periods with headings
 
 Don't end headings with periods.
 
-For more information, see [Headings](https://developers.google.com/style/headings).
+For more information, see [Headings](https://developers.google.com/style/headings.md.txt).
 
 ## Periods with numbers
 
 Use a period to represent a decimal point. (Using a comma to separate the decimal part
 of a number is the editorial custom in some countries, but not in the US.)
 
-For more information, see [Numbers](https://developers.google.com/style/numbers).
+For more information, see [Numbers](https://developers.google.com/style/numbers.md.txt).
 
 ## Periods with captions
 
-See [Figure captions](https://developers.google.com/style/images#figure-captions).
+See [Figure captions](https://developers.google.com/style/images.md.txt#figure-captions).
 
 ## Periods with alt text
 
-See [Alt text](https://developers.google.com/style/images#alt-text).
+See [Alt text](https://developers.google.com/style/images.md.txt#alt-text).
 
 ## Periods with abbreviations
 
@@ -107,7 +107,7 @@ Put a period after a shortened word.
 
 Don't put periods after the letters of an acronym or initialism.
 
-For more information, see [Abbreviations](https://developers.google.com/style/abbreviations).
+For more information, see [Abbreviations](https://developers.google.com/style/abbreviations.md.txt).
 
 ## Spaces between sentences
 

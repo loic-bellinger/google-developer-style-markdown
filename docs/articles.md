@@ -15,14 +15,14 @@ Not recommended: Create VM instance
 
 For more information about using standard English word order and about writing
 for a global audience in general, see
-[Write for a global audience](https://developers.google.com/style/translation).
+[Write for a global audience](https://developers.google.com/style/translation.md.txt).
 
 For more information about writing clear headings and titles, see
-[Headings and titles](https://developers.google.com/style/headings).
+[Headings and titles](https://developers.google.com/style/headings.md.txt).
 
 For information about using articles before product names, see
-[Articles before product names](https://developers.google.com/style/product-names#the-with-names).
+[Articles before product names](https://developers.google.com/style/product-names.md.txt#the-with-names).
 
 For information about using *a* or *an* before an abbreviation when the pronunciation
 of the abbreviation can vary, see
-[Indefinite articles before abbreviations](https://developers.google.com/style/abbreviations#articles).
+[Indefinite articles before abbreviations](https://developers.google.com/style/abbreviations.md.txt#articles).

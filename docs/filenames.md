@@ -3,6 +3,8 @@ title: "Filenames"
 source: https://developers.google.com/style/filenames
 ---
 
+# Filenames and file types
+
 ## Guidelines for names
 
 Make file and directory names lowercase, with the occasional exception for consistency, to make file searches easier and search results more useful. For example, because most Unix-style operating systems are case sensitive, they can't find a file named `Impersonate-Service-Accounts.html` if you search for `impersonate-service-accounts.html`. Linux and macOS interpret these as two distinct files.
@@ -51,10 +53,10 @@ The following sections discuss how to reference files.
 
 When referring to a specific file, do the following:
 
-- Use [code font](https://developers.google.com/style/code-in-text).
-- Include the word *file* after the filename. For more information, see [Grammatical treatment of code elements](https://developers.google.com/style/code-in-text#grammatical-treatment-of-code-elements).
-- Use the exact spelling of the filename even if it doesn't follow [naming guidelines](https://developers.google.com/style/filenames#naming-guidelines).
-- If a sample of the file is included on the page, follow the [code sample](https://developers.google.com/style/code-samples) guidelines and precede a code sample with an introductory sentence or paragraph that includes the filename.
+- Use [code font](https://developers.google.com/style/code-in-text.md.txt).
+- Include the word *file* after the filename. For more information, see [Grammatical treatment of code elements](https://developers.google.com/style/code-in-text.md.txt#grammatical-treatment-of-code-elements).
+- Use the exact spelling of the filename even if it doesn't follow [naming guidelines](https://developers.google.com/style/filenames.md.txt#naming-guidelines).
+- If a sample of the file is included on the page, follow the [code sample](https://developers.google.com/style/code-samples.md.txt) guidelines and precede a code sample with an introductory sentence or paragraph that includes the filename.
 
 Recommended: In the following
 `build.sh` file, modify the default values for all parameters:

@@ -3,6 +3,8 @@ title: "UI elements and interaction"
 source: https://developers.google.com/style/ui-elements
 ---
 
+# UI elements and interaction
+
 ## Focus on the task
 
 When practical, state instructions in terms of what the reader
@@ -28,7 +30,7 @@ expander arrow.
 The rest of this page focuses on scenarios where you've decided it's
 useful to explicitly discuss UI elements.
 
-For information about writing procedures, see [Procedures](https://developers.google.com/style/procedures).
+For information about writing procedures, see [Procedures](https://developers.google.com/style/procedures.md.txt).
 
 ## Format names of UI elements
 
@@ -36,7 +38,7 @@ When referring to any UI element by name, put its name in bold, using the
 `b` element in HTML or `**` in Markdown. This
 includes names for buttons, menus, dialogs, windows, list items, or any other
 feature on the page that has a visible name. Don't use code font for UI elements,
-unless it's an element that meets the [requirements for code font](https://developers.google.com/style/code-in-text).
+unless it's an element that meets the [requirements for code font](https://developers.google.com/style/code-in-text.md.txt).
 In that case, use both code font and bold.
 
 > [!NOTE]
@@ -97,7 +99,7 @@ In the **File** menu, click **Tools**.
 
 Don't use slang terms for UI elements---for example,
 *hamburger icon* or *zippy*. For more information, see
-[Buttons and icons](https://developers.google.com/style/ui-elements#buttons).
+[Buttons and icons](https://developers.google.com/style/ui-elements.md.txt#buttons).
 Recommended:
 To expand the **Advanced options** section, click the
 expander arrow.
@@ -112,7 +114,7 @@ The following sections define some terms to use when referring to UI
 elements.
 
 For prepositions to use with these elements, see the
-[Prepositions](https://developers.google.com/style/ui-elements#prepositions) table.
+[Prepositions](https://developers.google.com/style/ui-elements.md.txt#prepositions) table.
 
 ### Windows, pages, dialogs, panes, and sections
 
@@ -128,7 +130,7 @@ In the **MyApp** page, click **Edit**.
 
 *Page* is the preferred term when referring to a web page in general and to a subpage
 of a console in particular. For more information, see
-[console](https://developers.google.com/style/word-list#console).
+[console](https://developers.google.com/style/word-list.md.txt#console).
 Recommended:
 In the Google Cloud console, go to the **Deployments** page.
 
@@ -175,7 +177,7 @@ To tell the reader where to find a command in a menu or submenu, use a phrase li
 *In the **File** menu, select **Open**.*
 
 Don't use *drop-down* as a synonym for *menu*. See
-[drop-down](https://developers.google.com/style/word-list#drop-down).
+[drop-down](https://developers.google.com/style/word-list.md.txt#drop-down).
 
 #### Use angle brackets
 
@@ -193,13 +195,13 @@ interprets this as *Select View and then Tools and then Developer Tools*.
 ### HTML
 
 ```
-Select <b>View&ampnbsp;<span aria-label="and then">></span> Tools&ampnbsp;<span aria-label="and then">></span> Developer Tools</b>.
+Select <b>View&nbsp;<span aria-label="and then">></span> Tools&nbsp;<span aria-label="and then">></span> Developer Tools</b>.
 ```
 
 ### Markdown
 
 ```
-Select **View&ampnbsp;<span aria-label="and then">></span> Tools <span aria-label="and then">></span> Developer Tools**.
+Select **View&nbsp;<span aria-label="and then">></span> Tools <span aria-label="and then">></span> Developer Tools**.
 ```
 
 This notation is useful for abbreviating a longer phrase like *In the **File** menu, select **Open**.* However, this notation applies only to
@@ -254,7 +256,7 @@ Not recommended: Click
 .
 
 If the icon tooltip is identical to the name of the icon, use an
-[empty `alt` attribute](https://developers.google.com/style/images#alt-text).
+[empty `alt` attribute](https://developers.google.com/style/images.md.txt#alt-text).
 
 If you're unsure of the name of the icon, inspect the element using browser
 tools. In many cases, a visual element like an icon has an ARIA attribute
@@ -307,7 +309,7 @@ accessibility and localization reasons.
   ![List of services.](https://developers.google.com/static/style/images/list-of-services.png)
 
   For more information about when and how to use screenshots, see
-  [Diagrams, figures, and other images](https://developers.google.com/style/images).
+  [Diagrams, figures, and other images](https://developers.google.com/style/images.md.txt).
 
 ### Tab
 
@@ -451,7 +453,7 @@ Not recommended: To save, press
 
 To refer to a key that the user types to enter that key's value as text input,
 use the `code` element, not the `kbd` element.
-For more information, see [Code font](https://developers.google.com/style/text-formatting#code-font).
+For more information, see [Code font](https://developers.google.com/style/text-formatting.md.txt#code-font).
 
 To refer to a keyboard key, use the key's name. If that's ambiguous, use the
 form *the <kbd><var translate="no">KEY_NAME</var></kbd> key*.
@@ -504,18 +506,18 @@ When documenting the UI, use the following prepositions.
 
 To describe an action on the page, use the following verbs. For more
 information about each verb, see its corresponding entry on the
-[word list](https://developers.google.com/style/word-list).
+[word list](https://developers.google.com/style/word-list.md.txt).
 
-- [Click](https://developers.google.com/style/word-list#click)
-- [Choose](https://developers.google.com/style/word-list#choose)
-- [Drag](https://developers.google.com/style/word-list#drag)
-- [Enable](https://developers.google.com/style/word-list#enable)
-- [Enter, type](https://developers.google.com/style/word-list#enter)
-- Go to (see [scroll](https://developers.google.com/style/word-list#scroll))
-- [Hold the pointer over](https://developers.google.com/style/word-list#hold-the-pointer-over)
-- [Press](https://developers.google.com/style/word-list#press)
-- [Select](https://developers.google.com/style/word-list#select)
-- [Tap](https://developers.google.com/style/word-list#tap)
-- [Turn on, turn off](https://developers.google.com/style/word-list#turn-on)
+- [Click](https://developers.google.com/style/word-list.md.txt#click)
+- [Choose](https://developers.google.com/style/word-list.md.txt#choose)
+- [Drag](https://developers.google.com/style/word-list.md.txt#drag)
+- [Enable](https://developers.google.com/style/word-list.md.txt#enable)
+- [Enter, type](https://developers.google.com/style/word-list.md.txt#enter)
+- Go to (see [scroll](https://developers.google.com/style/word-list.md.txt#scroll))
+- [Hold the pointer over](https://developers.google.com/style/word-list.md.txt#hold-the-pointer-over)
+- [Press](https://developers.google.com/style/word-list.md.txt#press)
+- [Select](https://developers.google.com/style/word-list.md.txt#select)
+- [Tap](https://developers.google.com/style/word-list.md.txt#tap)
+- [Turn on, turn off](https://developers.google.com/style/word-list.md.txt#turn-on)
 
-For information about writing procedures, see [Procedures](https://developers.google.com/style/procedures).
+For information about writing procedures, see [Procedures](https://developers.google.com/style/procedures.md.txt).

@@ -3,6 +3,8 @@ title: "Accessibility"
 source: https://developers.google.com/style/accessibility
 ---
 
+# Write accessible documentation
+
 We write our developer documentation with accessibility in mind. This page is not an exhaustive
 reference, but describes some general guidelines and examples that illustrate best practices to
 follow. The
@@ -13,13 +15,13 @@ experience for all readers.
 
 For other writing best practices, see the following resources:
 
-- [Write for a global audience](https://developers.google.com/style/translation)
-- [Write inclusive documentation](https://developers.google.com/style/inclusive-documentation)
-- [Voice and tone](https://developers.google.com/style/tone)
+- [Write for a global audience](https://developers.google.com/style/translation.md.txt)
+- [Write inclusive documentation](https://developers.google.com/style/inclusive-documentation.md.txt)
+- [Voice and tone](https://developers.google.com/style/tone.md.txt)
 
 ## General dos and don'ts
 
-- Don't use ableist language. Avoid bias and harm when discussing disability and accessibility. For more information, see [Writing inclusive documentation](https://developers.google.com/style/inclusive-documentation).
+- Don't use ableist language. Avoid bias and harm when discussing disability and accessibility. For more information, see [Writing inclusive documentation](https://developers.google.com/style/inclusive-documentation.md.txt).
 - Ensure that readers can reach all parts of the document (including tabs, form-submission buttons, and interactive elements) by using only a keyboard, without a mouse or trackpad.
 - Use a screen reader to test your documentation. This test can help you find accessibility issues in your content and is a good way to self-edit your content. To try out a screen reader, see [List of screen readers](https://wikipedia.org/wiki/List_of_screen_readers).
 - In HTML, use [semantic
@@ -29,13 +31,13 @@ For other writing best practices, see the following resources:
 - Avoid unnecessary font formatting. (Screen readers explicitly describe text modifications.)
 - If you're documenting a product that includes specialized accessibility features, then explicitly document those features. For example, the Google Cloud CLI (`gcloud` CLI) includes togglable accessibility features such as percentage progress bars and ASCII box rendering.
 - Don't force line breaks (hard returns) within sentences and paragraphs. Line breaks might not work well in resized windows or with enlarged text.
-- Avoid when possible [camel case](https://wikipedia.org/wiki/Camel_case) and [all caps](https://wikipedia.org/wiki/All_caps). Some screen readers read capitalized letters individually, and some languages are [unicase](https://wikipedia.org/wiki/Unicase). Follow [capitalization](https://developers.google.com/style/capitalization) guidelines.
+- Avoid when possible [camel case](https://wikipedia.org/wiki/Camel_case) and [all caps](https://wikipedia.org/wiki/All_caps). Some screen readers read capitalized letters individually, and some languages are [unicase](https://wikipedia.org/wiki/Unicase). Follow [capitalization](https://developers.google.com/style/capitalization.md.txt) guidelines.
 - Depending on the screen reader (or personal settings), not all punctuation marks are read. Make sure that the same meaning is conveyed to the reader without punctuation marks. For that reason, avoid when possible the use of exclamation marks, question marks, and semicolons.
 - Don't use *\&* instead of *and* in headings, text, navigation, or tables of contents. However, it's OK to use *\&* when referencing UI elements that use *\&*, or in table headings and diagram labels where space constraints require abbreviation. Of course, it's fine to use `&` for technical purposes in code.
 
 ## Ease of reading
 
-- Break up walls of text to aid in scannability. For example, separate [paragraphs](https://developers.google.com/style/paragraph-structure), create [headings](https://developers.google.com/style/headings), and use [lists](https://developers.google.com/style/lists).
+- Break up walls of text to aid in scannability. For example, separate [paragraphs](https://developers.google.com/style/paragraph-structure.md.txt), create [headings](https://developers.google.com/style/headings.md.txt), and use [lists](https://developers.google.com/style/lists.md.txt).
 - Use shorter sentences. Try to use fewer than 26 words per sentence.
 - Define acronyms and abbreviations on first usage and if they're used infrequently.
 - Use parallel writing structures for similar things. For example, start each list in the same format.
@@ -62,31 +64,31 @@ unique.
 - Tag headings using heading elements. In HTML: `h1`, `h2`, and so on. In Markdown: `#`, `##`, and so on.
 - Use a level-1 heading for the page title or main content heading.
 
-For more information and examples, see [Headings and titles](https://developers.google.com/style/headings).
+For more information and examples, see [Headings and titles](https://developers.google.com/style/headings.md.txt).
 
 ## Links
 
-- Use [meaningful link text](https://developers.google.com/style/cross-references#descriptive-link-text). Links should make sense when read out of context.
+- Use [meaningful link text](https://developers.google.com/style/cross-references.md.txt#descriptive-link-text). Links should make sense when read out of context.
 - Don't use *click here* or *read this document*. Some people who use screen readers jump from link to link to scan a page and need to understand what a link contains.
-- Use *see* to refer to links and cross-references. For more information, see [see](https://developers.google.com/style/word-list#see).
-- When a link does anything that the reader might not expect, such as downloading a file, opening in a new tab, or jumping to another section on the same page, explain that behavior when you link. For more information, see [Explain unexpected link behavior](https://developers.google.com/style/cross-references#explain-behavior).
+- Use *see* to refer to links and cross-references. For more information, see [see](https://developers.google.com/style/word-list.md.txt#see).
+- When a link does anything that the reader might not expect, such as downloading a file, opening in a new tab, or jumping to another section on the same page, explain that behavior when you link. For more information, see [Explain unexpected link behavior](https://developers.google.com/style/cross-references.md.txt#explain-behavior).
 - When possible, avoid adjacent links. Instead, put a character in between to separate them.
 
 ## Lists
 
-- In a [procedure](https://developers.google.com/style/procedures), make each instruction a [list item](https://developers.google.com/style/lists).
+- In a [procedure](https://developers.google.com/style/procedures.md.txt), make each instruction a [list item](https://developers.google.com/style/lists.md.txt).
 - Use lists to make it easier for the reader to follow the steps.
 
 ## Images
 
-- For every image, provide an alt attribute. For alt attributes that contain [alt text](https://developers.google.com/style/images#alt-text), use alt text that adequately summarizes the intent of each image. If the image is purely decorative, use empty alt text.
+- For every image, provide an alt attribute. For alt attributes that contain [alt text](https://developers.google.com/style/images.md.txt#alt-text), use alt text that adequately summarizes the intent of each image. If the image is purely decorative, use empty alt text.
 - Don't present new information in images. Always provide an equivalent text explanation with the image.
 - Don't repeat images unless absolutely necessary.
 - Don't use images of text, code samples, or terminal output. Use actual text.
 - Use SVG instead of PNG if available. SVGs stay sharp when you zoom in on the image.
 
 For more information, see
-[Text associated with images](https://developers.google.com/style/images#text-associated-with-images).
+[Text associated with images](https://developers.google.com/style/images.md.txt#text-associated-with-images).
 
 ## Videos, recordings, and GIFs
 
@@ -97,7 +99,7 @@ For more information, see
 ## Buttons and icons
 
 - For form-submission buttons, use the native HTML `button` element.
-- An icon is a symbol or image that represents an object or a function. For information about using icons, see the [Buttons and icons](https://developers.google.com/style/ui-elements#buttons) section of the "UI elements and interaction" page.
+- An icon is a symbol or image that represents an object or a function. For information about using icons, see the [Buttons and icons](https://developers.google.com/style/ui-elements.md.txt#buttons) section of the "UI elements and interaction" page.
 
 ## UI navigation
 
@@ -105,7 +107,7 @@ When you use angle brackets (`>`) to document menu paths, add an
 [`aria-label` attribute](https://www.w3.org/TR/WCAG20-TECHS/ARIA14.html)
 to help screen readers interpret the brackets as "and then" instead of as
 "greater than" or "keyboard arrow right". For more information and examples, see
-[Menu bar](https://developers.google.com/style/ui-elements#term-menus).
+[Menu bar](https://developers.google.com/style/ui-elements.md.txt#term-menus).
 
 ## Tables
 
@@ -117,10 +119,10 @@ to help screen readers interpret the brackets as "and then" instead of as
   attribute](https://www.w3.org/WAI/tutorials/tables/multi-level/) and make sure that the headings have unique IDs.
 - Avoid when possible tables in the middle of a numbered procedure.
 - Don't merge cells. Don't use `colspan` or `rowspan` attributes.
-- Don't use tables unless it's the best method to present your information. Tables are challenging for screen readers. For more information, see [List or table](https://developers.google.com/style/tables#list-or-table).
-- Don't present new information in tables through images or symbols alone; always provide a descriptive `alt` attribute for the image or symbol. For more information, see [Alt text](https://developers.google.com/style/images#alt-text).
+- Don't use tables unless it's the best method to present your information. Tables are challenging for screen readers. For more information, see [List or table](https://developers.google.com/style/tables.md.txt#list-or-table).
+- Don't present new information in tables through images or symbols alone; always provide a descriptive `alt` attribute for the image or symbol. For more information, see [Alt text](https://developers.google.com/style/images.md.txt#alt-text).
 
-For more information, see [Tables](https://developers.google.com/style/tables).
+For more information, see [Tables](https://developers.google.com/style/tables.md.txt).
 
 ## Interactive elements
 
@@ -169,7 +171,7 @@ of communicating information.
 - If you're using color, an icon, or outline thickness to convey state, then also provide a secondary cue, such as a change in the text label.
 - Refer to buttons and other elements by their label. For visual elements
   that have no text, don't try to describe the element. Instead, use the element's
-  `https://www.w3.org/TR/WCAG20-TECHS/ARIA14.html`
+  `aria-label`
   attribute if possible.
   For example:
 
@@ -193,8 +195,8 @@ of communicating information.
   Not recommended: In the diagram above,
   clients run jobs on multi-team or single-team clusters.
 
-  If a [UI element](https://developers.google.com/style/ui-elements) is hard to find,
-  [provide a screenshot](https://developers.google.com/style/images).
+  If a [UI element](https://developers.google.com/style/ui-elements.md.txt) is hard to find,
+  [provide a screenshot](https://developers.google.com/style/images.md.txt).
 
   Recommended:
   Click **Menu**.

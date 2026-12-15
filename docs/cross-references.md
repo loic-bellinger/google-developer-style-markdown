@@ -3,6 +3,8 @@ title: "Cross-references and linking"
 source: https://developers.google.com/style/cross-references
 ---
 
+# Cross-references and linking
+
 In general, cross-references link to nonessential information that adds to
 the reader's understanding.
 
@@ -86,7 +88,7 @@ title or heading that you're referencing.
 
 For more information about how to capitalize the page title in a
 cross-reference, see
-[Capitalization in references to titles and headings](https://developers.google.com/style/capitalization#capitalization-in-references-to-titles-and-headings).
+[Capitalization in references to titles and headings](https://developers.google.com/style/capitalization.md.txt#capitalization-in-references-to-titles-and-headings).
 
 Recommended: For more
 information, see
@@ -118,14 +120,14 @@ Don't use phrases such as *this document*, *this article*, or *click here*.
 
 Recommended:
 For more information, see
-[Make headings into link targets](https://developers.google.com/style/headings-targets).
+[Make headings into link targets](https://developers.google.com/style/headings-targets.md.txt).
 
 Not recommended:
-Want more? [Click here!](https://developers.google.com/style/headings-targets)
+Want more? [Click here!](https://developers.google.com/style/headings-targets.md.txt)
 
 Not recommended:
 For more information,
-see [this document](https://developers.google.com/style/headings-targets).
+see [this document](https://developers.google.com/style/headings-targets.md.txt).
 
 ### Avoid URLs as link text
 
@@ -161,7 +163,7 @@ Not recommended: [Google Kubernetes Engine](https://cloud.google.com/kubernetes-
 If the text includes a command or another element usually conveyed with
 code font, include the description of the code element with the link text,
 unless doing so is awkward or redundant. For more information about elements
-that appear in code font, see [Code in text](https://developers.google.com/style/code-in-text).
+that appear in code font, see [Code in text](https://developers.google.com/style/code-in-text.md.txt).
 
 Recommended: To create an
 instance with a custom hostname, run the `gcloud instances create`
@@ -192,13 +194,13 @@ information, see..." or "For more information about..., see... ."
 Include the "about..." clause when the link text or surrounding context
 doesn't clearly indicate why you're referring the reader to this information.
 For more information, see the
-[Clarify the purpose of a link](https://developers.google.com/style/cross-references#clarify-purpose)
+[Clarify the purpose of a link](https://developers.google.com/style/cross-references.md.txt#clarify-purpose)
 section of this document.
 
 Don't use *on* instead of *about*.
 
 Use *see* to refer to links and cross-references. For more information, see
-[see](https://developers.google.com/style/word-list#see).
+[see](https://developers.google.com/style/word-list.md.txt#see).
 
 Recommended: For more information, see
 [Load balancing and scaling](https://cloud.google.com/compute/docs/load-balancing-and-autoscaling).
@@ -219,7 +221,7 @@ explanation specific, but don't repeat the link text.
 If you're introducing a cross-reference with "For more information..."
 phrasing, then you can do this by adding an "about..." phrase. For more
 information, see the
-[Write link introductions](https://developers.google.com/style/cross-references#link-introductions) section
+[Write link introductions](https://developers.google.com/style/cross-references.md.txt#link-introductions) section
 of this document.
 
 Recommended: For more
@@ -255,7 +257,7 @@ then provide that context. The following are a few such situations:
 
   Recommended: For more
   information, see the
-  [Write descriptive link text](https://developers.google.com/style/cross-references#descriptive-link-text)
+  [Write descriptive link text](https://developers.google.com/style/cross-references.md.txt#descriptive-link-text)
   section of this document.
 - **Links to sections on another page.** When you're linking
   to a section heading on another page, use the same wording and formatting as you
@@ -268,10 +270,10 @@ then provide that context. The following are a few such situations:
   [Create a table](https://cloud.google.com/bigtable/docs/managing-tables#create-table).
 
   Recommended: For more information, see
-  [Install libraries](https://developers.google.com/style/cross-references#different-page)
+  [Install libraries](https://developers.google.com/style/cross-references.md.txt#different-page)
   in "Building new audiences based on existing customer lifetime value."
-- **Links that open in a new tab.** For more information, see the [Open links in the current tab](https://developers.google.com/style/cross-references#current-tab) section of this document.
-- **Links that go to a different domain or server.** For more information, see the [Don't use external link icons](https://developers.google.com/style/cross-references#external-link-icons) section of this document.
+- **Links that open in a new tab.** For more information, see the [Open links in the current tab](https://developers.google.com/style/cross-references.md.txt#current-tab) section of this document.
+- **Links that go to a different domain or server.** For more information, see the [Don't use external link icons](https://developers.google.com/style/cross-references.md.txt#external-link-icons) section of this document.
 
 ## Open links in the current tab
 
